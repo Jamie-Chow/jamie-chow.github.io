@@ -1,0 +1,7 @@
+<section class="fp-shelf" aria-label="个人足迹清单 / Personal collection">
+  {% assign kinds = 'film,game' | split: ',' %}
+  {% for kind in kinds %}{% assign works = site.data.footprint_shelf | where: 'type', kind %}
+  <details class="fp-shelf-group"><summary>{% if kind == 'film' %}<span data-lang-block="zh">我看过的影视</span><span data-lang-block="en">My watch history</span>{% else %}<span data-lang-block="zh">我玩过的游戏</span><span data-lang-block="en">Games I’ve played</span>{% endif %} ({{ works.size }})</summary>
+    <ul>{% for work in works %}<li><span data-lang-block="zh">{{ work.zh | default: work.en | escape }}</span><span data-lang-block="en">{{ work.en | default: work.zh | escape }}</span>{% if work.year %} <small>{{ work.year | escape }}</small>{% endif %}</li>{% endfor %}</ul>
+  </details>{% endfor %}
+</section>

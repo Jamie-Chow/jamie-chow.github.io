@@ -1,0 +1,6 @@
+{% for item in include.items %}
+  <div class="hobby">
+    <strong><span data-lang-block="en">{{ item.name_en | escape }}</span><span data-lang-block="zh">{{ item.name_zh | escape }}</span></strong>
+    {% include bi.html en=item.en zh=item.zh %}
+  </div>
+{% endfor %}

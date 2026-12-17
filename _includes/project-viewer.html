@@ -1,0 +1,11 @@
+<dialog id="project-viewer" aria-labelledby="screen-title">
+  <div class="viewer-bar">
+    <button type="button" data-step="-1" aria-label="Previous / 上一张">←</button>
+    <button type="button" data-step="1" aria-label="Next / 下一张">→</button>
+    <strong id="screen-title" aria-live="polite"></strong>
+    <a target="_blank" rel="noopener"><span data-lang-block="zh">原图</span><span data-lang-block="en">Full size</span> ↗</a>
+    <button type="button" data-close autofocus aria-label="Close / 关闭">×</button>
+  </div>
+  <img alt="">
+</dialog>
+<script defer src="{{ '/assets/js/projects.js' | relative_url }}"></script>

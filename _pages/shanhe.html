@@ -1,0 +1,88 @@
+---
+permalink: /projects/shanhe/
+title: "Worldwright University · 山河大学新经管学程"
+excerpt: "BE ASPIRING · Explore Worldwright University’s 108-course curriculum, prerequisites and optional Proof of Learn records."
+---
+{% assign school = site.data.projects.items | where: 'id', 'shanhe' | first %}
+{% assign total = 0 %}
+{% for group in site.data.curriculum %}{% assign total = total | plus: group.courses.size %}{% endfor %}
+<section class="section project-catalog curriculum">
+  <a class="back-to-projects" target="_self" href="{{ '/projects/' | relative_url }}#shanhe">← <span data-lang-block="zh">开发项目</span><span data-lang-block="en">Projects</span></a>
+  <h1 class="section__title"><span data-lang-block="zh">山河大学 · 新经管学程</span><span data-lang-block="en">Worldwright University · Economics and Management</span></h1>
+  <div class="study-intro">
+    <div>
+      <strong>BE ASPIRING <span aria-hidden="true"> · </span><span data-lang-block="zh">2026 年 11 月版</span><span data-lang-block="en">November 2026</span></strong>
+      <p data-lang-block="zh">修一条地铁，谁出钱、谁借款、谁偿还？土地与能源从哪里来，谁有权决定线路？我用国家账、企业账、家户账、自然账和权责账，从五个角度追踪同一项决策。</p>
+      <p data-lang-block="en">Who pays for a new subway line? Who borrows and repays the money? Where do the land and energy come from, and who chooses the route? I follow the same decision through five accounts covering the state, firms, households, nature and public authority.</p>
+      <p data-lang-block="zh">我把这些问题编进 108 门课。七个学科模块的 100 门课提供分析工具，8 门 ING 课程包括一门方法课、六门政策问题课和一门政治实践课。我正借助 AI 逐门编写教材、制作课件。</p>
+      <p data-lang-block="en">I designed 108 courses around questions like these. The 100 courses in seven modules introduce the tools. The eight ING courses apply them through a methods class, six policy problems and a political practicum. I am writing textbooks and slides with AI assistance.</p>
+      <div class="study-links">
+        <a href="#courses" target="_self"><span data-lang-block="zh">浏览课程目录</span><span data-lang-block="en">Browse courses</span> ↓</a>
+        <a href="#proof" target="_self"><span data-lang-block="zh">链上学习证明</span><span data-lang-block="en">Proof of Learn</span> ↓</a>
+      </div>
+    </div>
+    <div>
+      {% include project-screen.html item=school.tree %}
+      <p class="study-caption"><span data-lang-block="zh">学习路径示例 · 点击放大技能树，沿连线查看先修关系。</span><span data-lang-block="en">A sample path through the curriculum. Enlarge the skill tree to trace prerequisites.</span></p>
+    </div>
+  </div>
+  <section class="study-paths" id="study-paths">
+    <h2 class="section__title"><span data-lang-block="zh">三条学习路线</span><span data-lang-block="en">Three paths through the curriculum</span></h2>
+    <p data-lang-block="zh">会计金融、信管技术和能源科技三条路线共用基础课和 ING 实践课。以 E14「能源金融与衍生品」为例，先修课是 A23「衍生品、互换与复杂金融合约」，推荐先学 E13「能源会计与财报分析」。</p>
+    <p data-lang-block="en">The accounting and finance, information management and technology, and energy technology paths share foundations and ING courses. For example, E14 Energy Finance and Derivatives requires A23 Derivatives, Swaps and Complex Financial Contracts. I also recommend E13 Energy Accounting and Financial Statement Analysis.</p>
+    {% include project-views.html views=school.views %}
+  </section>
+  <section id="courses">
+    <h2 class="section__title"><span data-lang-block="zh">课程目录 · {{ total }} 门</span><span data-lang-block="en">Course catalog · {{ total }} courses</span></h2>
+    <div class="course-search" hidden>
+      <label for="course-query"><span data-lang-block="zh">搜索编号或中英文课名</span><span data-lang-block="en">Search by code or title in either language</span></label>
+      <div>
+        <input type="search" id="course-query" placeholder="B09 · 机器学习 · Machine Learning" autocomplete="off">
+        <output for="course-query" aria-live="polite"><span id="course-count">{{ total }}</span> / {{ total }}</output>
+      </div>
+    </div>
+    <p class="no-courses" hidden><span data-lang-block="zh">没有匹配课程，请换个关键词或清空搜索。</span><span data-lang-block="en">No courses found. Try a different term or clear the search.</span></p>
+    {% for group in site.data.curriculum %}
+      <details class="course-group"{% if forloop.first %} open{% endif %}>
+        <summary>
+          <b>{{ group.code }}</b>
+          <span data-lang-block="zh">{{ group.zh }}</span><span data-lang-block="en">{{ group.en | escape }}</span>
+          <small><span class="group-count">{{ group.courses.size }}</span> <span data-lang-block="zh">门</span><span data-lang-block="en">courses</span></small>
+        </summary>
+        <ul>
+          {% for course in group.courses %}
+            <li class="course" data-code="{{ course.code }}">
+              <b>{{ course.code }}</b>
+              <div>
+                <span class="course-title"{% if course.code == 'R07' %} hidden{% endif %}><span data-lang-block="zh">{{ course.zh | escape }}</span><span data-lang-block="en">{{ course.en | escape }}</span></span>
+                {% if course.code == 'R06' %}
+                  <label class="course-unlock" hidden><input id="r06-done" type="checkbox"> <span data-lang-block="zh">我已学完《金刚经》，显示 R07</span><span data-lang-block="en">I have completed The Diamond Sutra. Show R07.</span></label>
+                {% elsif course.code == 'R07' %}
+                  <span class="course-locked"><span data-lang-block="zh">完成 R06《金刚经》后开放</span><span data-lang-block="en">Available after R06, The Diamond Sutra</span></span>
+                {% endif %}
+              </div>
+            </li>
+          {% endfor %}
+        </ul>
+      </details>
+    {% endfor %}
+  </section>
+  <section id="proof">
+    <h2 class="section__title"><span data-lang-block="zh">链上学习证明 · Proof of Learn</span><span data-lang-block="en">Proof of Learn · On-chain records</span></h2>
+    <p data-lang-block="zh">在山河大学，学习免费，无需连接钱包。希望留下可核验记录的学习者，可以自愿选择链上计时。我正在本地测试面向 Conflux Core 的智能合约，尚未在主网部署或发放徽章。</p>
+    <p data-lang-block="en">Learning is free and requires no wallet. Learners who want a verifiable record will be able to opt into on-chain timing. I am testing the smart contracts locally for Conflux Core. Mainnet deployment and badge issuance are still pending.</p>
+    <ol data-lang-block="zh">
+      <li><strong>确定课程版本。</strong>每个版本使用独立的智能合约，发布时固定课程内容摘要和每节课的参考时长。</li>
+      <li><strong>逐节签名。</strong>学习者用自己的钱包分别签署开始与结束交易。两笔交易所在区块的时间差须大于该节的参考时长。</li>
+      <li><strong>自愿领章。</strong>按顺序完成全部课节后，可选择付费领取不可转让的学习徽章。同一钱包对同一课程版本只能领取一枚。</li>
+    </ol>
+    <ol data-lang-block="en">
+      <li><strong>Identify the course version.</strong> Each version has its own contract that fixes a digest of its content and a reference duration for each lesson.</li>
+      <li><strong>Sign each session.</strong> The learner signs start and end transactions with their wallet. The difference between the block timestamps must exceed the lesson’s reference duration.</li>
+      <li><strong>Choose whether to claim a badge.</strong> After completing all lessons in order, a learner may pay to claim one non-transferable badge per wallet for that course version.</li>
+    </ol>
+    <p class="study-note"><span data-lang-block="zh">徽章记录学习者本人签署的学习声明、时间和课程版本。它不能证明知识掌握程度，也不授予学位或职业资格。</span><span data-lang-block="en">The badge records the learner’s signed declaration, session times and course version. It does not certify mastery, confer a degree or grant a professional qualification.</span></p>
+  </section>
+  {% include project-viewer.html %}
+  <script defer src="{{ '/assets/js/curriculum.js' | relative_url }}"></script>
+</section>

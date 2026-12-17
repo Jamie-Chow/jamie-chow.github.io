@@ -1,0 +1,469 @@
+intro:
+  en: My research follows dollar stablecoins from issuance into banking, Treasury, currency and equity markets. I also study energy, carbon markets
+    and the economics of science.
+  zh: 我的研究从美元稳定币的发行出发，追踪其与银行、国债、外汇和股票市场的联系。其他研究涉及能源、碳市场与科学计量。
+sections:
+  - key: under_review
+    en: Submitted and Under Review
+    zh: 在投与在审稿件
+  - key: manuscripts
+    en: Research Manuscripts
+    zh: 研究文稿
+  - key: journals
+    en: Journal Articles
+    zh: 期刊论文
+  - key: conferences
+    en: Conference Papers
+    zh: 会议论文
+under_review:
+  - id: issuance-forecast
+    year: 2026
+    title: 'Forecasting Stablecoin Issuance: Economic Information and Model Comparisons across Horizons'
+    title_zh: 稳定币发行量预测：跨期限经济信息与模型比较
+    type_en: Submitted
+    type_zh: 在投
+    chapter: Issuance forecasts
+    chapter_zh: 发行预测
+    authors: '**Zhoujiayi**, Yan-Ran Ma, Jian-Feng Guo'
+    authors_zh: '**周家屹**、马嫣然、郭剑锋'
+    venue_en: 'Submitted to *International Journal of Forecasting*'
+    pdf: /files/papers/zhou2026forecast.pdf
+    description_en: Forecasting net USDT and USDC issuance at horizons of one, seven, 30 and 90 days.
+    abstract_en: |-
+      Which information helps forecast net issuance beyond supply histories? Peg deviations improve next-day USDT and weekly USDC forecasts. On-chain activity is the most informative single addition for weekly USDT. At 30 days, adding crypto market activity alone lowers mean absolute error for both coins. We group predictors by their position in the issuance process and compare them in the same forecast combination. At 90 days, macro-financial conditions are the best single addition for USDT. The full set of indicators gives USDC its largest reduction in mean absolute error at that horizon.
+
+      **Table 10, Panel B.** Percentage reduction in mean absolute error relative to the supply-history baseline. For each coin the first figure adds its best single group of indicators, and the second adds all groups.
+
+      - 1 day · USDT (Peg deviations) 3.53% / 1.46%, USDC (Macro-financial conditions) 0.06% / 0.09%
+      - 7 days · USDT (On-chain activity) 7.67% / 10.28%, USDC (Peg deviations) 1.79% / 2.83%
+      - 30 days · USDT (Crypto market activity) 0.66% / -4.01%, USDC (Crypto market activity) 0.52% / -1.94%
+      - 90 days · USDT (Macro-financial conditions) 15.68% / 14.30%, USDC (Derivatives and leverage) 0.71% / 5.71%
+    venue_zh: '已投稿至 *International Journal of Forecasting*'
+    description_zh: 比较 USDT 与 USDC 净发行在 1、7、30、90 天四个期限的预测表现。
+    abstract_zh: |-
+      在历史供给量之外，哪些信息有助于预测净发行？锚定偏离有助于预测次日 USDT 和一周 USDC，链上活动对一周 USDT 的预测最有用。预测 30 天净发行时，单独加入加密市场活动指标可以降低两种稳定币的平均绝对误差。我们按指标在发行流程中的位置分组，在同一组合预测模型下比较预测表现。对 90 天的 USDT，宏观金融条件是最有效的单组增量信息。对同期限的 USDC，纳入全部指标时平均绝对误差降幅最大。
+
+      **表 10，B 面板。** 以下是相对仅用供给历史的基准模型，平均绝对误差的降幅。每种币的第一个数对应表现最好的单组外部指标，第二个数对应全部指标。负值表示误差上升。
+
+      - 1 天 · USDT（锚定偏离）3.53% / 1.46%，USDC（宏观金融条件）0.06% / 0.09%
+      - 7 天 · USDT（链上活动）7.67% / 10.28%，USDC（锚定偏离）1.79% / 2.83%
+      - 30 天 · USDT（加密市场活动）0.66% / -4.01%，USDC（加密市场活动）0.52% / -1.94%
+      - 90 天 · USDT（宏观金融条件）15.68% / 14.30%，USDC（衍生品与杠杆）0.71% / 5.71%
+    bibtex: |-
+      @unpublished{issuanceforecast,
+        author = {Jia-Yi Zhou and Yan-Ran Ma and Jian-Feng Guo},
+        title = {Forecasting Stablecoin Issuance: Economic Information and Model Comparisons across Horizons},
+        year = {2026},
+        note = {Submitted to the International Journal of Forecasting}
+      }
+    original_en: true
+  - id: zhou2026crypto
+    year: 2026
+    title: 'Crypto Financial Risk in Five Dimensions: Progress and Future Directions'
+    title_zh: 加密金融风险的五个维度：研究进展与未来方向
+    type_en: Under Review
+    type_zh: 在审稿件
+    chapter: Crypto financial risk
+    chapter_zh: 加密金融风险
+    authors: '**Zhoujiayi**, Jing-Jing Li, Bin-Bin Xu, Yan-Ran Ma, Jian-Feng Guo'
+    authors_zh: '**周家屹**、李晶晶、徐彬彬、马嫣然、郭剑锋'
+    venue_en: Risk Sciences · Under review as of November 2026 · [Earlier preprint on SSRN](https://doi.org/10.2139/ssrn.7225798)
+    description_en: Drawing on 1,170 publications and 2,277 security incidents, we examine risk sources, measurement, transmission, hedging and governance.
+    abstract_en: |-
+      We use BERTopic and bibliometric analysis to study 1,170 academic and institutional publications alongside evidence from 2,277 security events. We group 20 themes into five dimensions of financial risk: sources, measurement, transmission, hedging and governance. The literature moves from Bitcoin valuation towards interconnected markets, DeFi vulnerabilities, stablecoin fragility and macroprudential governance. Core themes recur across three embedding models.
+
+      In my November 2026 record, the preprint had 2,990 downloads and ranked 118th of 5,400 in SSRN’s Cryptocurrency Research category by downloads.
+    venue_zh: Risk Sciences · 外审中（2026 年 11 月） · [SSRN 早期预印本](https://doi.org/10.2139/ssrn.7225798)
+    description_zh: 结合 1,170 篇学术与机构文献和 2,277 起安全事件，从风险来源、度量、传导、对冲与治理五个维度梳理加密金融风险。
+    abstract_zh: |-
+      我们结合 BERTopic 与文献计量分析，梳理 1,170 篇学术及机构文献，并用 2,277 起安全事件补充考察运行风险。20 个主题归入风险来源、度量、传导、对冲和治理五个维度。研究重心从比特币估值逐渐扩展到跨市场联系、DeFi 脆弱性、稳定币风险和宏观审慎治理。三种嵌入模型均识别出重复出现的核心主题。
+
+      据我在 2026 年 11 月的记录，该预印本累计下载 2,990 次，在 SSRN 的 Cryptocurrency Research 类别中按下载量列第 118 位（共 5,400 篇）。
+    bibtex: |-
+      @unpublished{zhou2026crypto,
+        author = {Jia-Yi Zhou and Jing-Jing Li and Bin-Bin Xu and Yan-Ran Ma and Jian-Feng Guo},
+        title = {Crypto Financial Risk in Five Dimensions: Progress and Future Directions},
+        year = {2026},
+        note = {Risk Sciences · Under review as of November 2026}
+      }
+    pdf: /files/papers/zhou2026crypto.pdf
+    original_en: true
+  - id: power-technology-tree
+    year: 2026
+    title: 'A Deep Learning Framework for Automated Technology Tree Generation: Large-Scale Application to Power Data Elements'
+    title_zh: 自动生成技术树的深度学习框架：面向电力数据要素的大规模应用
+    type_en: Under Review
+    type_zh: 在审稿件
+    chapter: Energy data
+    chapter_zh: 电力数据
+    authors: Binbin Xu, Weiwei Fan, Qi Cao, Siyao Liu, **Zhoujiayi**, Zhiwei Yang, Zhifeng Wei, Jianfeng Guo
+    authors_zh: 徐彬彬、范唯唯、曹琪、刘思瑶、**周家屹**、杨智伟、魏志丰、郭剑锋
+    venue_en: Engineering Applications of Artificial Intelligence · Under review as of November 2026 · [Request manuscript](mailto:zhoujiayi23@mails.ucas.ac.cn?subject=A%20Deep%20Learning%20Framework%20for%20Automated%20Technology%20Tree%20Generation%3A%20Large-Scale%20Application%20to%20Power%20Data%20Elements)
+    description_en: Using deep learning to construct technology trees in the power sector.
+    abstract_en: We study automated technology-tree construction with deep learning and apply the framework to power-sector data technologies.
+    venue_zh: Engineering Applications of Artificial Intelligence · 外审中（2026 年 11 月） · [索阅文稿](mailto:zhoujiayi23@mails.ucas.ac.cn?subject=A%20Deep%20Learning%20Framework%20for%20Automated%20Technology%20Tree%20Generation%3A%20Large-Scale%20Application%20to%20Power%20Data%20Elements)
+    description_zh: 利用深度学习自动构建电力数据要素技术树。
+    abstract_zh: 我们研究如何用深度学习自动构建技术树，并将该框架应用于电力数据要素领域。
+    bibtex: |-
+      @unpublished{powertechnologytree,
+        author = {Binbin Xu and Weiwei Fan and Qi Cao and Siyao Liu and Jiayi Zhou and Zhiwei Yang and Zhifeng Wei and Jianfeng Guo},
+        title = {A Deep Learning Framework for Automated Technology Tree Generation: Large-Scale Application to Power Data Elements},
+        year = {2026},
+        note = {Engineering Applications of Artificial Intelligence · Under review as of November 2026}
+      }
+    original_en: true
+manuscripts:
+  - id: isfc-theory
+    year: 2026
+    title: 'ISFC: An Increment-Stock-Flow-Consistent Framework For Financial System Analysis'
+    title_zh: ISFC：用于金融体系分析的增量—存量—流量一致框架
+    type_en: Research Manuscript
+    type_zh: 研究文稿
+    chapter: Monetary theory
+    chapter_zh: 货币理论
+    authors: '**Zhoujiayi**, Yan-Ran Ma, Jian-Feng Guo'
+    authors_zh: '**周家屹**、马嫣然、郭剑锋'
+    venue_en: '[Request manuscript](mailto:zhoujiayi23@mails.ucas.ac.cn?subject=ISFC%3A%20An%20Increment-Stock-Flow-Consistent%20Framework%20For%20Financial%20System%20Analysis)'
+    description_en: Credit creation, circulation and interest payments through the accounts of borrowers and lenders.
+    abstract_en: Where does the money for interest payments come from in a credit economy? We extend stock-flow-consistent modelling by recording each
+      transaction across the accounts of all parties. The framework lets us follow the circulation of credit money and investigate how interest payments
+      and interest rates arise.
+    venue_zh: '[索阅文稿](mailto:zhoujiayi23@mails.ucas.ac.cn?subject=ISFC%3A%20An%20Increment-Stock-Flow-Consistent%20Framework%20For%20Financial%20System%20Analysis)'
+    description_zh: 从借款人和贷款人的账目追踪信用创造、货币循环与利息支付。
+    abstract_zh: 信用货币体系中，付息的钱从哪里来？我们在存量—流量一致模型中逐笔对应交易各方的账户，追踪信用货币的循环过程，分析利息的来源与利率的形成机制。
+    bibtex: |-
+      @unpublished{isfctheory,
+        author = {Jia-Yi Zhou and Yan-Ran Ma and Jian-Feng Guo},
+        title = {ISFC: An Increment-Stock-Flow-Consistent Framework For Financial System Analysis},
+        year = {2026},
+        note = {Research manuscript}
+      }
+    original_en: true
+  - id: issuance-drivers
+    year: 2026
+    title: Time-Varying Drivers of Stablecoin Net Issuance
+    title_zh: 稳定币净发行的时变驱动因素
+    type_en: Research Manuscript
+    type_zh: 研究文稿
+    chapter: Issuance drivers
+    chapter_zh: 发行驱动
+    authors: '**Zhoujiayi**, Yan-Ran Ma, Jian-Feng Guo'
+    authors_zh: '**周家屹**、马嫣然、郭剑锋'
+    venue_en: '[Request manuscript](mailto:zhoujiayi23@mails.ucas.ac.cn?subject=Time-Varying%20Drivers%20of%20Stablecoin%20Net%20Issuance)'
+    description_en: How peg deviations and holder behaviour relate to changes in circulating supply.
+    abstract_en: Using two measures of circulating supply, we examine how net issuance varies over time. After 2021, deviations from the dollar peg
+      are most closely associated with net USDT issuance. For USDC, the association between long-term holders’ net accumulation and supply growth varies
+      across periods.
+    venue_zh: '[索阅文稿](mailto:zhoujiayi23@mails.ucas.ac.cn?subject=Time-Varying%20Drivers%20of%20Stablecoin%20Net%20Issuance)'
+    description_zh: 考察锚定偏离、持有人行为与稳定币流通量变化的关系。
+    abstract_zh: 我们用两种流通量口径考察净发行的时变驱动因素。2021 年以后，USDT 的价格偏离与其净发行关系最密切。对 USDC，长期持有人的净积累与供给增长之间的联系随时期而变。
+    bibtex: |-
+      @unpublished{issuancedrivers,
+        author = {Jia-Yi Zhou and Yan-Ran Ma and Jian-Feng Guo},
+        title = {Time-Varying Drivers of Stablecoin Net Issuance},
+        year = {2026},
+        note = {Research manuscript}
+      }
+    original_en: true
+  - id: treasury-curve
+    year: 2026
+    title: 'USDT, USDC, and the Treasury Yield Curve: Evidence from 2020–June 2026'
+    title_zh: USDT、USDC 与美国国债收益率曲线：2020 年至 2026 年 6 月的经验证据
+    type_en: Research Manuscript
+    type_zh: 研究文稿
+    chapter: Treasury markets
+    chapter_zh: 美国国债
+    authors: '**Zhoujiayi**, Yan-Ran Ma, Jian-Feng Guo, Bin-Bin Xu'
+    authors_zh: '**周家屹**、马嫣然、郭剑锋、徐彬彬'
+    venue_en: English manuscript · 1 December 2026
+    pdf: /files/papers/zhou2026treasury.pdf
+    description_en: How USDT and USDC issuance and redemption relate to Treasury yields across maturities from 2020 to June 2026.
+    abstract_en: We match daily circulating supply and Treasury yields with issuer reserve records. In the ten weekdays following a USDC contraction,
+      the three-month Treasury yield rises relative to the ten-year yield. Following a USDT contraction, it rises relative to the Federal Reserve’s
+      overnight reverse repo rate. The full-sample bill response is concentrated in supply contractions. Daily holdings of Circle’s reserve fund show
+      that withdrawals can coincide with repayment of maturing bills and reductions in other Treasury positions.
+    venue_zh: 英文稿 · 2026 年 12 月 1 日
+    description_zh: 分析 2020 年至 2026 年 6 月 USDT、USDC 发行和赎回与不同期限美债收益率的关系。
+    abstract_zh: 我们将每日流通量、美债收益率与发行商储备记录相对照。USDC 供给收缩后的 10 个工作日内，3 个月期美债收益率相对 10 年期收益率上升。USDT 供给收缩后，上升的则是 3 个月期收益率相对美联储隔夜逆回购利率的利差。全样本中，短债收益率的反应主要集中在供给收缩一侧。Circle
+      储备基金的逐日持仓显示，资金流出可以同时伴随国库券到期回款和其他美债头寸下降。
+    bibtex: |-
+      @unpublished{treasurycurve,
+        author = {Jia-Yi Zhou and Yan-Ran Ma and Jian-Feng Guo and Bin-Bin Xu},
+        title = {USDT, USDC, and the Treasury Yield Curve: Evidence from 2020–June 2026},
+        year = {2026},
+        note = {Research manuscript}
+      }
+    original_en: true
+  - id: currency-risk
+    year: 2026
+    title: 'Stablecoin Supply and Currency Risk across 43 Economies'
+    title_zh: 稳定币供给与各国汇率风险：来自 43 个经济体的证据
+    type_en: Research Manuscript
+    type_zh: 研究文稿
+    chapter: Foreign exchange
+    chapter_zh: 外汇市场
+    authors: '**Zhoujiayi**, Yan-Ran Ma, Jian-Feng Guo, Bin-Bin Xu'
+    authors_zh: '**周家屹**、马嫣然、郭剑锋、徐彬彬'
+    venue_en: '[Request manuscript](mailto:zhoujiayi23@mails.ucas.ac.cn?subject=Stablecoin%20Supply%20and%20Currency%20Risk%20across%2043%20Economies)'
+    description_en: How USDT and USDC supply changes relate to currency returns and volatility across 43 economies.
+    abstract_en: We compare changes in USDT and USDC supply with exchange rates against the dollar in 43 economies. The clearest difference concerns the Korean won. Higher USDC supply is associated with a larger decline in next-week volatility for the won than for its peers. Adding stablecoin supply measures increases forecast errors for won volatility and eighth-week returns in the later test period.
+    venue_zh: '[索阅文稿](mailto:zhoujiayi23@mails.ucas.ac.cn?subject=Stablecoin%20Supply%20and%20Currency%20Risk%20across%2043%20Economies)'
+    description_zh: 考察 USDT 和 USDC 供给变化与 43 个经济体的汇率收益和波动之间的关系。
+    abstract_zh: 我们将 USDT 和 USDC 的供给变化与 43 个经济体的本币兑美元汇率进行比较。韩元与其他货币的差异最明显。USDC 供给增加时，韩元下一周的日波动率降幅更大。在后期样本外检验中，加入稳定币供给指标后，韩元波动率和第八周汇率收益的预测误差均有所上升。
+    bibtex: |-
+      @unpublished{currencyrisk,
+        author = {Jia-Yi Zhou and Yan-Ran Ma and Jian-Feng Guo and Bin-Bin Xu},
+        title = {Stablecoin Supply and Currency Risk across 43 Economies},
+        year = {2026},
+        note = {Research manuscript}
+      }
+    original_en: true
+  - id: stablecoin-legislation
+    year: 2026
+    title: 'Stablecoin Legislation and Asset Pricing: Evidence from U.S. Financial and Crypto-Related Stocks'
+    title_zh: 稳定币立法与资产定价：美国金融及加密相关股票的证据
+    type_en: Research Manuscript
+    type_zh: 研究文稿
+    chapter: Regulation
+    chapter_zh: 金融监管
+    authors: '**Zhoujiayi**, Yan-Ran Ma, Jian-Feng Guo, Bin-Bin Xu'
+    authors_zh: '**周家屹**、马嫣然、郭剑锋、徐彬彬'
+    venue_en: '[Request manuscript](mailto:zhoujiayi23@mails.ucas.ac.cn?subject=Stablecoin%20Legislation%20and%20Asset%20Pricing%3A%20Evidence%20from%20U.S.%20Financial%20and%20Crypto-Related%20Stocks)'
+    description_en: U.S. financial and crypto-related stock prices around stablecoin legislation.
+    abstract_en: We examine how U.S. financial firms and crypto-related companies are priced around developments in dollar stablecoin legislation,
+      comparing the responses across equity sectors.
+    venue_zh: '[索阅文稿](mailto:zhoujiayi23@mails.ucas.ac.cn?subject=Stablecoin%20Legislation%20and%20Asset%20Pricing%3A%20Evidence%20from%20U.S.%20Financial%20and%20Crypto-Related%20Stocks)'
+    description_zh: 比较美国金融股和加密相关股票在稳定币立法事件前后的价格反应。
+    abstract_zh: 围绕美元稳定币立法进展，我们比较美国金融股与加密相关股票的价格反应，考察同一立法事件在不同细分板块的定价差异。
+    bibtex: |-
+      @unpublished{stablecoinlegislation,
+        author = {Jia-Yi Zhou and Yan-Ran Ma and Jian-Feng Guo and Bin-Bin Xu},
+        title = {Stablecoin Legislation and Asset Pricing: Evidence from U.S. Financial and Crypto-Related Stocks},
+        year = {2026},
+        note = {Research manuscript}
+      }
+    original_en: true
+  - id: equity-risk
+    year: 2026
+    title: 'Where Digital Dollars Go: Stablecoin Balances, Transfers and U.S. Equity Risk'
+    title_zh: 数字美元流向何处：稳定币余额、转账与美国股票风险
+    type_en: Research Manuscript
+    type_zh: 研究文稿
+    chapter: Equity risk
+    chapter_zh: 股票风险
+    authors: '**Zhoujiayi**, Yan-Ran Ma, Jian-Feng Guo, Bin-Bin Xu'
+    authors_zh: '**周家屹**、马嫣然、郭剑锋、徐彬彬'
+    venue_en: '[Request manuscript](mailto:zhoujiayi23@mails.ucas.ac.cn?subject=Where%20Digital%20Dollars%20Go%3A%20Stablecoin%20Balances%2C%20Transfers%20and%20U.S.%20Equity%20Risk)'
+    description_en: Stablecoin balances, issuance and transfers in relation to risk in four U.S. equity sectors.
+    abstract_en: Outstanding balances, net issuance and on-chain transfers describe different kinds of activity. We compare how each relates to subsequent
+      returns and volatility in four U.S. equity sectors.
+    venue_zh: '[索阅文稿](mailto:zhoujiayi23@mails.ucas.ac.cn?subject=Where%20Digital%20Dollars%20Go%3A%20Stablecoin%20Balances%2C%20Transfers%20and%20U.S.%20Equity%20Risk)'
+    description_zh: 考察稳定币余额、发行和转账与美股四个板块风险的关系。
+    abstract_zh: 稳定币余额、净发行与链上转账分别衡量存量、供给变化和流通活动。我们比较三种指标与美国四个股票板块后续收益及波动的关系。
+    bibtex: |-
+      @unpublished{equityrisk,
+        author = {Jia-Yi Zhou and Yan-Ran Ma and Jian-Feng Guo and Bin-Bin Xu},
+        title = {Where Digital Dollars Go: Stablecoin Balances, Transfers and U.S. Equity Risk},
+        year = {2026},
+        note = {Research manuscript}
+      }
+    original_en: true
+  - id: isfc-application
+    chapter: ISFC Applications
+    chapter_zh: ISFC 应用
+    year: 2026
+    type_en: Research Manuscript
+    type_zh: 研究文稿
+    title: 'From Money View to Stablecoin Markets: An ISFC Account of Issuance, Banking, Bond, FX, and Equity Linkages'
+    title_zh: 从货币观到稳定币市场：稳定币发行及银行、债券、外汇与股票关联的 ISFC 分析
+    authors: '**Zhoujiayi**'
+    authors_zh: '**周家屹**'
+    venue_en: '[Request manuscript](mailto:zhoujiayi23@mails.ucas.ac.cn?subject=From%20Money%20View%20to%20Stablecoin%20Markets%3A%20An%20ISFC%20Account%20of%20Issuance%2C%20Banking%2C%20Bond%2C%20FX%2C%20and%20Equity%20Linkages)'
+    venue_zh: '[索阅文稿](mailto:zhoujiayi23@mails.ucas.ac.cn?subject=From%20Money%20View%20to%20Stablecoin%20Markets%3A%20An%20ISFC%20Account%20of%20Issuance%2C%20Banking%2C%20Bond%2C%20FX%2C%20and%20Equity%20Linkages)'
+    description_en: Tracing issuance and redemption through bank deposits, short-term debt, currency demand and equity valuations.
+    description_zh: 沿稳定币发行和赎回的资金路径，追踪银行存款、短债持仓、外汇需求与股票估值的联系。
+    abstract_en: This paper applies the Incremental Stock-Flow-Consistent (ISFC) framework to explain stablecoin issuance mechanisms and their relationships
+      with banking, bond, foreign-exchange, and equity markets. Using consistent balance-sheet accounting, we trace how issuance, reserve allocation,
+      and redemption flows connect stablecoin platforms to traditional financial institutions and asset prices. We compare centralized fiat-backed,
+      decentralized algorithmic, and hybrid designs, and show how each architecture generates distinct balance-sheet multipliers and risk transmission
+      channels. The framework unifies the empirical chapters of the dissertation by providing a common accounting language for issuance-driven macro-financial
+      linkages.
+    abstract_zh: 本文应用增量存量流量一致（ISFC）框架解释稳定币发行机制及其与银行、债券、外汇和股票市场的关系。通过一致的资产负债表会计，我们追踪发行、储备配置与赎回流动如何将稳定币平台与传统金融机构及资产价格相联系。我们比较中心化法币抵押型、去中心化算法型与混合型设计，展示每种架构如何产生不同的资产负债表乘数与风险传导渠道。该框架为论文的实证章节提供统一的会计语言，以理解发行驱动的宏观金融关联。
+    bibtex: |-
+      @unpublished{isfcapplication,
+        author = {Zhoujiayi},
+        title = {From Money View to Stablecoin Markets: An ISFC Account of Issuance, Banking, Bond, FX, and Equity Linkages},
+        year = {2026},
+        note = {Research manuscript}
+      }
+journals:
+  - id: zhou2025ranking
+    year: 2025
+    title: 'Ranking Influential Non-Content Factors on Scientific Papers’ Citation Impact: A Multidomain Comparative Analysis'
+    title_zh: 影响科学论文被引的非内容因素：跨学科比较与排序
+    type_en: Journal Article
+    type_zh: 期刊论文
+    authors: Jiannan Zhu, **Zhoujiayi**, Jiaofeng Pan, Fu Gu, Jianfeng Guo
+    authors_zh: 朱建楠、**周家屹**、潘教峰、顾复、郭剑锋
+    venue_en: Big Data and Cognitive Computing, 9(2), 30
+    description_en: Across mathematics, computer science and management, author prestige and the number of references consistently rank among the strongest
+      predictors of citation counts. The importance of journal, article and collaboration characteristics differs by field.
+    abstract_en: This paper investigates the non-content factors that shape scientific papers' citation impact across three disciplines. By combining
+      machine learning and quantile regression, we rank the influence of author reputation, journal metrics, reference count, and collaboration patterns.
+      The results highlight that author prominence and the breadth of references consistently rank highest, while the contribution of other factors
+      varies by field.
+    venue_zh: Big Data and Cognitive Computing, 9(2), 30
+    description_zh: 在数学、计算机科学和管理学中，作者声誉和参考文献数量都与论文被引次数密切相关。期刊、篇幅与合作方式的重要性则存在学科差异。
+    abstract_zh: 本文研究影响科学论文引用影响力的非内容因素，覆盖三个学科。通过机器学习与分位数回归相结合，我们对作者声望、期刊指标、参考文献数量与合作模式的影响进行排名。结果表明，作者知名度与参考文献广度始终最为重要，其他因素的贡献则因领域而异。
+    doi: 10.3390/bdcc9020030
+    pdf: /files/papers/zhou2025ranking.pdf
+    bibtex: |-
+      @article{zhou2025ranking,
+        author = {Jiannan Zhu and Jiayi Zhou and Jiaofeng Pan and Fu Gu and Jianfeng Guo},
+        title = {Ranking Influential Non-Content Factors on Scientific Papers’ Citation Impact: A Multidomain Comparative Analysis},
+        year = {2025},
+        journal = {Big Data and Cognitive Computing},
+        volume = {9},
+        number = {2},
+        pages = {30},
+        doi = {10.3390/bdcc9020030}
+      }
+    original_en: true
+  - id: zhou2022carbon
+    year: 2023
+    title: A Model for Calculating the Value of Carbon Emission Rights Based on the Ideas of Biophysical Economics
+    title_zh: 基于生物物理经济学思想的碳排放权价值测算模型研究
+    type_en: Journal Article
+    type_zh: 期刊论文
+    authors: '**Zhoujiayi**, Lian-yong Feng, Jin-hong Zhu'
+    authors_zh: '**周家屹**、冯连勇、朱金宏'
+    venue_en: Chinese Journal of Management Science, 31(10), 96–105
+    description_en: We value emission rights through the cost of creating environmental capacity. Using forestry carbon sinks as a benchmark, 10,000
+      Monte Carlo trials give a distribution for the intrinsic value of carbon allowances.
+    abstract_en: We estimate the intrinsic value of emission allowances from the value of atmospheric capacity. Using Chinese land prices, timber prices and carbon sequestration data, we run 10,000 Monte Carlo trials to estimate a distribution of values and test sensitivity to key parameters. We also examine a reference price that accounts for differences in national circumstances.
+    venue_zh: 中国管理科学, 31(10), 96–105
+    description_zh: 我们以温室气体环境容量的生产成本解释碳排放权的内在价值，以林业碳汇为参照，通过 10,000 次蒙特卡洛试验测算价值区间，分析关键参数的敏感性。
+    abstract_zh: 我们以温室气体环境容量的价值衡量碳排放权的内在价值。以中国的土地价格、木材价格与杉木林碳汇数据为例，给影响价值的因素设定概率分布，进行 10,000 次蒙特卡洛试验，估计价值区间并检验参数敏感性。最后考察不同国情下的碳排放权参照价格。
+    doi: 10.16381/j.cnki.issn1003-207x.2021.1684
+    pdf: /files/papers/zhou2022carbon.pdf
+    bibtex: |-
+      @article{zhou2022carbon,
+        author = {周家屹 and 冯连勇 and 朱金宏},
+        title = {基于生物物理经济学思想的碳排放权价值测算模型研究},
+        year = {2023},
+        journal = {中国管理科学},
+        volume = {31},
+        number = {10},
+        pages = {96--105},
+        doi = {10.16381/j.cnki.issn1003-207x.2021.1684}
+      }
+  - id: zhou2023oilgas
+    year: 2023
+    title: Analysis of China’s Oil and Gas Imports and Exports from 2018 to 2022
+    title_zh: 2018—2022年中国油气进出口状况分析
+    type_en: Journal Article
+    type_zh: 期刊论文
+    authors: Lianyong Feng, Jinhong Zhu, **Zhoujiayi**, Ruirui Fang
+    authors_zh: 冯连勇、朱金宏、**周家屹**、方瑞瑞
+    venue_en: International Petroleum Economics, 31(6), 81–89
+    description_en: We track trade volumes, import origins and costs by fuel. China’s crude oil imports peaked in 2020 within the sample, while LNG
+      imports rose through 2021 and fell in 2022.
+    abstract_en: China relied on imports for roughly 70% of crude oil and 40% of natural gas consumption in 2018–2022. Crude imports peaked at 542 million tonnes in 2020 and fell in both subsequent years. In 2022, LNG import volumes declined by 19.47% while the combined oil and gas import bill rose 43% to RMB 2.9 trillion.
+    venue_zh: 国际石油经济, 31(6), 81–89
+    description_zh: 我们按品种梳理油气进出口规模、来源地和成本。样本期内，原油进口量于 2020 年达到峰值，LNG 进口量在 2021 年达到高点后于 2022 年下降。
+    abstract_zh: 2018—2022 年，中国原油与天然气的对外依存度分别在 70% 和 40% 左右。原油进口量在 2020 年达到 5.42 亿吨后连续两年下降。2022 年，LNG 进口量同比下降 19.47%，油气进口总额却同比增长 43%，达到 2.9 万亿元。
+    pdf: /files/papers/zhou2023oilgas.pdf
+    bibtex: |-
+      @article{zhou2023oilgas,
+        author = {冯连勇 and 朱金宏 and 周家屹 and 方瑞瑞},
+        title = {2018—2022年中国油气进出口状况分析},
+        year = {2023},
+        journal = {国际石油经济},
+        volume = {31},
+        number = {6},
+        pages = {81--89}
+      }
+conferences:
+  - id: computing-dispatch
+    year: 2026
+    title: Coordinating Computing Workloads across Data Centers with Multi-Agent Reinforcement Learning
+    title_zh: 基于多智能体强化学习的数据中心跨站点算力协同调度
+    type_en: Conference Paper
+    type_zh: 会议论文
+    authors: Binbin Xu, **Zhoujiayi**, Runnan Li, Lining Fan, Siyao Liu, Weiwei Fan, Jianfeng Guo
+    authors_zh: 徐彬彬、**周家屹**、李润楠、范力宁、刘思瑶、范唯唯、郭剑锋
+    venue_en: 10th Annual Academic Conference on Energy and Resource Systems Engineering · October 2026 · English translation of the Chinese title
+    description_en: Multi-agent reinforcement learning for dispatching workloads across data centres.
+    abstract_en: A scheduling simulation links 317 data-center sites with demand from 299 cities. We study how dispatch decisions trade off electricity,
+      carbon, transmission, waiting and rejected-task costs.
+    venue_zh: 第十届能源资源系统工程学术年会 · 2026 年 10 月
+    description_zh: 用多智能体强化学习研究跨数据中心算力调度。
+    abstract_zh: 调度仿真涵盖 317 个数据中心站点与 299 个城市需求来源，用改进的 IQL 和 QMIX 方法比较碳排放、购电、传输、等待和任务拒绝成本。
+    bibtex: |-
+      @misc{computingdispatch,
+        author = {徐彬彬 and 周家屹 and 李润楠 and 范力宁 and 刘思瑶 and 范唯唯 and 郭剑锋},
+        title = {基于多智能体强化学习的数据中心跨站点算力协同调度},
+        year = {2026},
+        note = {第十届能源资源系统工程学术年会 · 2026 年 10 月}
+      }
+  - id: power-data-bert
+    year: 2025
+    title: Building a Technology Tree for Power Data Elements with BERT
+    title_zh: 基于 BERT 的电力数据要素的深度技术树构建研究
+    type_en: Conference Paper
+    type_zh: 会议论文
+    authors: Binbin Xu, Weiwei Fan, Jianfeng Guo, Siyao Liu, **Zhoujiayi**, Zhiwei Yang, Zhifeng Wei
+    authors_zh: 徐彬彬、范唯唯、郭剑锋、刘思瑶、**周家屹**、杨智伟、魏志丰
+    venue_en: 27th Annual Conference on Management Science in China · August 2025 · English translation of the Chinese title
+    description_en: Mapping technologies related to power data with BERT.
+    abstract_en: We use BERT to organise technologies associated with power-sector data. I contributed the data processing and graph construction.
+    venue_zh: 第二十七届中国管理科学学术年会 · 2025 年 8 月
+    description_zh: 用 BERT 梳理电力数据要素的技术谱系。
+    abstract_zh: 我们利用 BERT 梳理电力数据要素的技术谱系。我承担了数据处理与图谱构建工作。
+    bibtex: |-
+      @misc{powerdatabert,
+        author = {徐彬彬 and 范唯唯 and 郭剑锋 and 刘思瑶 and 周家屹 and 杨智伟 and 魏志丰},
+        title = {基于 BERT 的电力数据要素的深度技术树构建研究},
+        year = {2025},
+        note = {第二十七届中国管理科学学术年会 · 2025 年 8 月}
+      }
+  - id: carbon-leverage
+    year: 2022
+    title: Did China’s Carbon Emissions Trading Affect Corporate Financial Leverage?
+    title_zh: 中国碳排放权交易影响企业财务杠杆了吗
+    type_en: Conference Paper
+    type_zh: 会议论文
+    authors: '**Zhoujiayi**'
+    authors_zh: '**周家屹**'
+    venue_en: 4th National Development Youth Forum, National School of Development, Peking University · April 2022 · English translation of the Chinese
+      title
+    description_en: Corporate leverage in China’s emissions-trading pilots.
+    abstract_en: I examined leverage in industries covered by China’s emissions-trading pilots and presented the paper at the forum, where it received
+      an outstanding paper award.
+    venue_zh: 北京大学国家发展研究院第四届国家发展青年论坛 · 2022 年 4 月
+    description_zh: 考察中国碳排放权交易试点与企业财务杠杆。
+    abstract_zh: 我考察中国碳排放权交易试点与纳入行业企业财务杠杆的关系，独立撰文并在论坛作现场报告，获评论坛优秀论文。
+    bibtex: |-
+      @misc{carbonleverage,
+        author = {周家屹},
+        title = {中国碳排放权交易影响企业财务杠杆了吗},
+        year = {2022},
+        note = {北京大学国家发展研究院第四届国家发展青年论坛 · 2022 年 4 月}
+      }
+patents:
+  - id: us2026dissipative
+    title_en: Industry Development State Assessment Device and Apparatus Based on Dissipative Structural Model
+    title_zh: 基于耗散结构模型的产业发展状态评估装置与设备
+    inventors_en: Jianfeng Guo, **Jamie Chow**, Qi Cao, Siyao Liu, Jiaofeng Pan
+    inventors_zh: 郭剑锋、**周家屹**、曹琪、刘思瑶、潘教峰
+    number: US 2026/0024039 A1 · U.S. application 19/346,554
+    number_zh: US 2026/0024039 A1 · 美国申请号 19/346,554
+    date: Filed Sep. 30, 2025 · Published Jan. 22, 2026
+    publication_date: '2026-01-22'
+    publication_number: US 2026/0024039 A1
+    date_zh: 2025 年 9 月 30 日申请 · 2026 年 1 月 22 日公开
+    status_en: Published application
+    status_zh: 申请已公开
+    description_en: The device models an industry as a dissipative structure to assess its development and identify emerging transition risks. I am
+      the second inventor. [Patent record](https://patents.justia.com/patent/20260024039)
+    description_zh: 该装置用耗散结构模型评估产业发展状态，辅助识别转型风险与可持续性瓶颈。我是第二发明人。 [专利公开记录](https://patents.justia.com/patent/20260024039)

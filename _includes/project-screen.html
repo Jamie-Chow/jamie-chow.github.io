@@ -1,0 +1,9 @@
+{% assign screen = '/images/projects/' | append: include.item.image | relative_url %}
+<a class="project-screen" href="{{ screen }}" target="_blank" rel="noopener">
+  <img loading="lazy" decoding="async" src="{{ screen }}" alt="">
+  <span class="project-caption"><span data-lang-block="zh">{{ include.item.caption_zh | escape }}</span><span data-lang-block="en">{{ include.item.caption_en | escape }}</span></span>
+  {% if include.item.label_zh %}
+    <span class="project-label" aria-hidden="true"><span data-lang-block="zh">{{ include.item.label_zh | escape }}</span><span data-lang-block="en">{{ include.item.label_en | escape }}</span></span>
+  {% endif %}
+  <span class="project-zoom" aria-hidden="true">⤢</span>
+</a>

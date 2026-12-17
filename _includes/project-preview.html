@@ -1,0 +1,18 @@
+{% assign catalog = site.data.projects.items %}
+{% assign featured = catalog | where: "featured", true %}
+<section class="section" id="project-preview">
+  <h2 class="section__title">
+    <span data-lang-block="en">Selected Projects</span><span data-lang-block="zh">开发项目精选</span>
+  </h2>
+  <div class="project-preview">
+    {% for project in featured %}
+      <article>
+        {% include project-images.html item=project %}
+        <h3><a target="_self" href="{% if project.link %}{{ project.link | relative_url }}{% else %}{{ '/projects/' | relative_url }}#{{ project.id }}{% endif %}"><span data-lang-block="zh">{{ project.zh }}</span><span data-lang-block="en">{{ project.en | escape }}</span>&nbsp;↗</a></h3>
+        <p><span data-lang-block="zh">{{ project.stat_zh }}</span><span data-lang-block="en">{{ project.stat_en }}</span></p>
+      </article>
+    {% endfor %}
+  </div>
+  <a class="catalog-link" target="_self" href="{{ '/projects/' | relative_url }}"><span data-lang-block="zh">全部 {{ catalog.size }} 个开发项目与本地数据集</span><span data-lang-block="en">All {{ catalog.size }} projects and datasets</span> →</a>
+  {% include project-viewer.html %}
+</section>

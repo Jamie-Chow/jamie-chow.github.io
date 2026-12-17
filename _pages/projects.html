@@ -1,0 +1,65 @@
+---
+permalink: /projects/
+title: "Projects · 开发项目"
+excerpt: "Jamie Chow’s education, economics, public affairs and research projects, with interface previews and dataset coverage."
+---
+{% assign catalog = site.data.projects %}
+<section class="section project-catalog" id="projects">
+  <h1 class="section__title"><span data-lang-block="zh">开发项目</span><span data-lang-block="en">Projects</span></h1>
+  <p class="catalog-intro">
+    <span data-lang-block="zh">我正在用超级智能（SI）辅助开发以下项目。点击界面截图可放大查看。数据规模以 2026 年 12 月的本地记录为准。</span>
+    <span data-lang-block="en">I develop these projects with help from superintelligence (SI). Select a screenshot to enlarge it. Dataset figures reflect my local records in December 2026.</span>
+  </p>
+  <div class="project-filters" role="group" aria-label="Filter by topic / 按主题筛选" hidden>
+    <button type="button" data-filter="all" aria-pressed="true"><span data-lang-block="zh">全部</span><span data-lang-block="en">All</span> <small>{{ catalog.items.size }}</small></button>
+    {% for category in catalog.categories %}
+      {% assign subset = catalog.items | where: 'category', category.id %}
+      <button type="button" data-filter="{{ category.id }}" aria-pressed="false"><span data-lang-block="zh">{{ category.zh }}</span><span data-lang-block="en">{{ category.en | escape }}</span> <small>{{ subset.size }}</small></button>
+    {% endfor %}
+  </div>
+  <div class="project-list">
+    {% for project in catalog.items %}
+      {% assign category = catalog.categories | where: 'id', project.category | first %}
+      <article class="project-entry" id="{{ project.id }}" data-category="{{ project.category }}">
+        <div class="project-text">
+          <div class="project-type">
+            <span data-lang-block="zh">{{ category.zh }}</span><span data-lang-block="en">{{ category.en | escape }}</span>
+            {% if project.complete %} · <span data-lang-block="zh">已完成</span><span data-lang-block="en">Completed</span>{% endif %}
+          </div>
+          <h2><span data-lang-block="zh">{{ project.zh }}</span><span data-lang-block="en">{{ project.en | escape }}</span></h2>
+          <p><span data-lang-block="zh">{{ project.summary_zh }}</span><span data-lang-block="en">{{ project.summary_en | escape }}</span></p>
+          {% if project.datasets %}
+            <dl class="project-datasets">
+              {% for dataset in project.datasets %}
+                <dt><span data-lang-block="zh">{{ dataset.label_zh | escape }}</span><span data-lang-block="en">{{ dataset.label_en | escape }}</span></dt>
+                <dd><span data-lang-block="zh">{{ dataset.zh | escape }}</span><span data-lang-block="en">{{ dataset.en | escape }}</span></dd>
+              {% endfor %}
+            </dl>
+          {% else %}
+            <p class="project-data">
+              {% if project.id == 'footprints' %}
+                {% assign n = site.data.footprint_overview.totals %}
+                <span data-lang-block="zh">展厅收录 {{ n.movie }} 部电影、{{ n.tv }} 条剧集记录和 {{ n.game }} 个游戏版本。{{ n.scenes }} 个场景关联 {{ n.places }} 处地点，游戏部分还整理了 {{ n.campaigns }} 场战役和 {{ n.missions }} 个任务。</span>
+                <span data-lang-block="en">The collection covers {{ n.movie }} films, {{ n.tv }} series entries and {{ n.game }} game editions. It links {{ n.scenes }} scenes to {{ n.places }} places and indexes {{ n.missions }} missions across {{ n.campaigns }} game campaigns.</span>
+              {% else %}
+                <span data-lang-block="zh">{{ project.data_zh }}</span><span data-lang-block="en">{{ project.data_en | escape }}</span>
+              {% endif %}
+            </p>
+          {% endif %}
+          {% if project.link %}
+            <a href="{{ project.link | relative_url }}" target="_self"><span data-lang-block="zh">{{ project.link_zh }}</span><span data-lang-block="en">{{ project.link_en }}</span> ↗</a>
+          {% endif %}
+        </div>
+        {% if project.image or project.views %}
+          {% include project-images.html item=project %}
+        {% elsif project.id == 'footprints' %}
+          <a class="story-map" href="{{ '/footprints/#map' | relative_url }}" target="_self">
+            <img loading="lazy" src="{{ '/assets/footprints/data/world.webp' | relative_url }}" width="1600" height="750" alt="">
+            <span><span data-lang-block="zh">故事地图</span><span data-lang-block="en">Story map</span> ↗</span>
+          </a>
+        {% endif %}
+      </article>
+    {% endfor %}
+  </div>
+  {% include project-viewer.html %}
+</section>

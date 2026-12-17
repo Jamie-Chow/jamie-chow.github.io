@@ -1,0 +1,95 @@
+intro:
+  en: A subscription to a dollar stablecoin changes several balance sheets at once. My dissertation follows those changes from token supply
+    into Treasury, currency and equity markets. I also study how credit and energy investment are financed.
+  zh: 一笔美元稳定币申购会同时改变多个主体的资产负债表。我的博士论文从这笔交易出发，研究稳定币供给与国债、外汇和股票市场的联系。我也关心信用如何创造，以及能源建设如何融资。
+projects:
+  - id: balance-sheets
+    title_en: Credit money and sectoral accounts
+    title_zh: 信用货币与部门账户
+    role_en: Doctoral research
+    role_zh: 博士研究
+    points:
+      - en: In our ISFC framework, we follow the entries created by lending, payment and interest across several balance sheets. The
+          questions concern where the money to pay interest comes from and how credit money circulates.
+        zh: 在 ISFC 框架中，我们对照放贷、支付和付息在不同主体账上形成的分录，考察付息资金的来源与信用货币的循环。
+      - en: A separate project covers 125 economies. I start from each economy’s published balance of payments and international investment
+          position, then use disclosures and estimates to reconstruct sectoral claims and liabilities.
+        zh: 另一项国别研究覆盖 125 个经济体。我从各国公布的国际收支平衡表与国际投资头寸表入手，再结合披露数据和必要估算，梳理央行、银行、财政、企业和居民之间的债权债务。
+  - id: issuance
+    title_en: Issuance, reserves and the yield curve
+    title_zh: 净发行、储备与收益率曲线
+    role_en: Doctoral research
+    role_zh: 博士研究
+    points:
+      - en: We study which information forecasts net issuance, how the drivers vary over time and how USDT and USDC supply contractions relate
+          to short Treasury yields. Banking liquidity, interest rates and reserve management connect these questions.
+        zh: 我们分别考察哪些信息有助于预测净发行、发行驱动因素如何随时期变化，以及 USDT 和 USDC 供给收缩与短期美债收益率的关系。银行流动性、利率与发行商储备管理贯穿这几项研究。
+  - id: market-risk
+    title_en: Currency and equity risk
+    title_zh: 汇率与股票风险
+    role_en: Doctoral research
+    role_zh: 博士研究
+    points:
+      - en: The currency study compares USDT and USDC supply changes with currency returns and volatility in 43 economies. Two U.S. equity studies
+          examine legislative developments and the separate information in stablecoin balances, issuance and transfers.
+        zh: 汇率研究考察 USDT 和 USDC 供给变化与 43 个经济体汇率收益和波动的关系。两篇美股研究分别考察立法事件，以及稳定币余额、发行和转账所提供的不同信息。
+      - en: My longer-term agenda asks how digital dollar circulation interacts with national monetary policy, and how tokenisation of U.S.
+          stocks might change sector returns and volatility.
+        zh: 在后续研究中，我还希望考察美元稳定币流通与各国货币政策的关系，以及美股上链如何影响不同板块的收益与波动。
+  - id: handbooks
+    title_en: Two handbooks in progress
+    title_zh: 正在编写的两本复式记账手册
+    role_en: Author
+    role_zh: 作者
+    points:
+      - en: One handbook traces the financing of China’s land development, infrastructure, energy and technology through the accounts of
+          governments, banks and firms. The other follows a stablecoin through subscription and redemption on the books of the holder, issuer
+          and custodian bank.
+        zh: 一本梳理中国土地、基建、能源和科技融资，对照财政、银行与企业的账目和偿债责任。另一本专门分析稳定币体系，把持有人、发行人和托管银行在申购与赎回时的账目对应起来。
+interests:
+  title_en: Research Interests
+  title_zh: 研究方向
+  items:
+    - en: Stablecoin economics and crypto-financial linkages
+      zh: 稳定币经济学与加密金融关联
+    - en: Balance-sheet accounting and the Money View
+      zh: 资产负债表会计与货币视角
+    - en: Causal inference and machine learning in finance
+      zh: 金融因果推断与机器学习
+    - en: International financial markets and digital dollarization
+      zh: 国际金融市场与数字美元化
+    - en: Financial regulation, systemic risk, and contagion
+      zh: 金融监管、系统性风险与传染
+    - en: Biophysical economics and sustainability accounting
+      zh: 生物物理经济学与可持续会计
+
+experience:
+  - id: practice
+    zh: 研究实践
+    en: Research Practice
+    entries:
+      - zh: "**2025 年 · 链上非法资金追踪**　与河北省公安厅刑警总队办案人员合作，参与 6 起案件的链上资金追踪和交易所调证申请，整理分析材料。"
+        en: "**2025 · On-chain investigations**　I worked with investigators from the Hebei Provincial Department of Public Security on six cases, tracing funds on-chain, preparing requests for exchange records and documenting the findings."
+      - zh: "**企业与交易所调研**　跟随导师走访华为、盛邦安全、国家电网相关单位、国家管网西气东输分公司、联合石化、上海石油天然气交易中心、上海期货交易所等。我负责记录访谈、整理录音并撰写调研报告。"
+        en: "**Fieldwork at companies and exchanges**　I joined my supervisor on visits to technology firms, power utilities, energy companies and exchanges, including Huawei, State Grid units, Unipec and the Shanghai Futures Exchange. I documented interviews and wrote field reports."
+      - zh: "**2021.06–2023.06 · 中国石油大学（北京）区块链金融研究中心**　作为研究成员，参与《元宇宙金融基础设施：DeFi 九讲》中以太坊主链、二层技术和 DeFi 协议相关章节的撰写与校对，并与各高校区块链社团联络。"
+        en: "**2021.06–2023.06 · Blockchain Finance Research Center, China University of Petroleum, Beijing**　I helped write and edit chapters on Ethereum, layer-two networks and DeFi protocols for a book on decentralized finance. I also coordinated with university blockchain societies."
+  - id: internship
+    zh: 实习
+    en: Internship
+    entries:
+      - zh: "**国家能源集团科学技术研究总院新能源技术研究中心**　2021.01–2021.03，数据库维护员。在田亚峻教授指导下，我维护煤矿、石化、化工和发电企业数据库，并用泛能源大数据库制作可视化图表。"
+        en: "**CHN Energy Investment Group (CHN Energy)**　January–March 2021. I worked as a database intern at the National Institute of Clean-and-Low-Carbon Energy (NICE), the group’s research institute. At its New Energy Technology Research Center, I maintained company databases and visualized data on coal mining, petrochemicals, chemicals and power generation under Prof. Yajun Tian’s supervision."
+  - id: conferences
+    zh: 参加会议与培训
+    en: Conferences & Training
+    host:
+      zh: 清华大学五道口金融学院
+      en: PBC School of Finance, Tsinghua University
+    entries:
+      - zh: 地缘经济与国际经济学新趋势研讨会
+        en: conference on geoeconomics and new trends in international economics
+      - zh: 宏观金融学术会议
+        en: Macro-Finance Conference
+      - zh: 金融经济学冬季学校
+        en: Winter School in Financial Economics

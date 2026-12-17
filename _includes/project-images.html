@@ -1,0 +1,13 @@
+{% if include.item.views %}
+  <div class="project-gallery{% if include.item.image %} project-gallery--cover{% endif %}">
+    {% if include.item.image %}{% include project-screen.html item=include.item %}{% endif %}
+    {% include project-views.html views=include.item.views %}
+  </div>
+{% elsif include.item.second %}
+  <div class="project-pair">
+    {% include project-screen.html item=include.item %}
+    {% include project-screen.html item=include.item.second %}
+  </div>
+{% else %}
+  {% include project-screen.html item=include.item %}
+{% endif %}

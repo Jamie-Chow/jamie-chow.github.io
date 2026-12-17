@@ -1,0 +1,31 @@
+{% assign n = site.data.footprint_overview.totals %}
+<section class="ca-teaser" aria-labelledby="teaser-title">
+  <div class="ca-teaser-copy">
+    <h2 id="teaser-title"><a href="{{ '/footprints/' | relative_url }}" target="_self"><span data-lang-block="zh">赛博足迹</span><span data-lang-block="en">Cyber Footprints</span> <span aria-hidden="true">↗</span></a></h2>
+    <p><span data-lang-block="zh">我把看过的电影和剧集、玩过的游戏记在这里。点开封面可以翻阅我的记录，也可以从地图上的一个地名走进作品的故事。</span><span data-lang-block="en">A record of the films and series I’ve watched and the games I’ve played. Open a cover to browse my collection, or pick a place on the map to step into a story.</span></p>
+    <div class="ca-teaser-links"><a href="{{ '/footprints/#catalog?type=film' | relative_url }}" target="_self"><span data-lang-block="zh">我的片单</span><span data-lang-block="en">My watch history</span></a><a href="{{ '/footprints/#catalog?type=game' | relative_url }}" target="_self"><span data-lang-block="zh">玩过的游戏</span><span data-lang-block="en">Games I’ve played</span></a><a href="{{ '/footprints/#map' | relative_url }}" target="_self"><span data-lang-block="zh">故事地图</span><span data-lang-block="en">Story map</span></a></div>
+  </div>
+  <div class="ca-teaser-plate">
+    <div class="ca-plate-map"><img src="{{ '/assets/footprints/data/world.webp' | relative_url }}" loading="lazy" width="1600" height="750" alt="">
+    {% for stop in site.data.footprint_overview.spotlights %}<i data-pin="{{ forloop.index0 }}" style="--x:{{ stop.x }}%;--y:{{ stop.y }}%" {% unless forloop.first %}hidden{% endunless %}></i>{% endfor %}</div>
+    <div class="ca-plate-controls" aria-label="地点选读 / Featured places">{% for stop in site.data.footprint_overview.spotlights %}<button type="button" data-spot="{{ forloop.index0 }}" aria-pressed="{% if forloop.first %}true{% else %}false{% endif %}"><span data-lang-block="zh">{{ stop.placeZh | escape }}</span><span data-lang-block="en">{{ stop.placeEn | escape }}</span></button>{% endfor %}</div>
+    <div class="ca-plate-info">{% for stop in site.data.footprint_overview.spotlights %}<a target="_self" data-spot-link="{{ forloop.index0 }}" href="{{ '/footprints/' | relative_url }}#work/{{ stop.id }}?scene={{ stop.i }}" {% unless forloop.first %}hidden{% endunless %}><span data-lang-block="zh">{{ stop.titleZh | escape }} · 查看场景</span><span data-lang-block="en">{{ stop.titleEn | escape }} · Open scene</span> ↗</a>{% endfor %}
+    <small><b>{{ n.film }}</b> <span data-lang-block="zh">部已看影视</span><span data-lang-block="en">watched</span> · <b>{{ n.game }}</b> <span data-lang-block="zh">个已玩游戏版本</span><span data-lang-block="en">games played</span></small></div>
+  </div>
+  <div class="ca-home-works">
+    {% assign cards = site.data.footprint_overview.picks | where: 'home', true %}
+    {% for work in cards %}
+      {% case work.view %}
+      {% when 'campaigns' %}{% assign note_zh = '翻看这款游戏的战役与关卡' %}{% assign note_en = 'Explore its campaigns and missions' %}
+      {% when 'map' %}{% assign note_zh = '在地图上看故事发生的地点' %}{% assign note_en = 'See where the story unfolds' %}
+      {% when 'space' %}{% assign note_zh = '在星图上回看作品中的天体' %}{% assign note_en = 'Explore its celestial settings' %}
+      {% else %}{% assign note_zh = '查看作品记录' %}{% assign note_en = 'Open this record' %}{% endcase %}
+      <a class="ca-home-work" target="_self" href="{{ '/footprints/' | relative_url }}#{% if work.view == 'work' %}work/{{ work.id }}{% else %}{{ work.view }}?work={{ work.id }}{% endif %}">
+        {% if work.image %}<span class="ca-poster" aria-hidden="true"><img alt="" loading="lazy" src="{{ '/assets/footprints/data/' | append: work.image | relative_url }}" style="width:{{ work.columns | times: 100 }}%;height:{{ work.rows | times: 100 }}%;left:{{ work.col | times: -100 }}%;top:{{ work.row | times: -100 }}%"></span>{% endif %}
+        <span class="ca-home-caption"><strong><span data-lang-block="zh">{{ work.zh | escape }}</span><span data-lang-block="en">{{ work.en | default: work.zh | escape }}</span></strong><small><span data-lang-block="zh">{{ note_zh }}</span><span data-lang-block="en">{{ note_en }}</span></small></span>
+        <span class="ca-home-arrow" aria-hidden="true">↗</span>
+      </a>
+    {% endfor %}
+  </div>
+</section>
+<script defer src="{{ '/assets/footprints/teaser.js' | relative_url }}"></script>

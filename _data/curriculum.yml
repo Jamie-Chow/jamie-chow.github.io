@@ -1,0 +1,357 @@
+# BE ASPIRING · November 2026. Course codes follow the original catalog.
+- code: B
+  zh: 基础课程
+  en: Foundations
+  courses:
+  - code: B01
+    zh: 开源与可复现工作流
+    en: Open Source and Reproducible Workflows
+  - code: B02
+    zh: 编程不难
+    en: Programming Made Simple
+  - code: B03
+    zh: 可视之美
+    en: The Art of Visualization
+  - code: B04
+    zh: 数学要素
+    en: Mathematical Foundations
+  - code: B05
+    zh: 矩阵力量 · 上
+    en: The Power of Matrices I
+  - code: B06
+    zh: 矩阵力量 · 下
+    en: The Power of Matrices II
+  - code: B07
+    zh: 统计至简
+    en: Statistics Made Simple
+  - code: B08
+    zh: 数据有道
+    en: Working with Data
+  - code: B09
+    zh: 机器学习
+    en: Machine Learning
+  - code: B10
+    zh: 社交网络分析
+    en: Social Network Analysis
+  - code: B11
+    zh: 英语听力 · 学术讲座与笔记
+    en: English Listening · Lectures and Note-Taking
+  - code: B12
+    zh: 英语口语 · 陈述、讨论与答辩
+    en: Spoken English · Presentations, Discussion and Defense
+  - code: B13
+    zh: 英语阅读 · 文献、合同与数据
+    en: English Reading · Papers, Contracts and Data
+  - code: B14
+    zh: 英语写作 · 论证、摘要与复现报告
+    en: English Writing · Arguments, Abstracts and Replication Reports
+  - code: B15
+    zh: 新经管导论 · 四大支柱
+    en: Introduction to Economics and Management · Four Pillars
+  - code: B16
+    zh: 复式记账原理与金融职业导论
+    en: Double-Entry Bookkeeping and Careers in Finance
+  - code: B17
+    zh: 博弈论 · 策略、议价与机制
+    en: Game Theory · Strategy, Bargaining and Mechanisms
+  - code: B18
+    zh: 跨院自主选修
+    en: Independent Elective Across Schools
+- code: E
+  zh: 能源与产业
+  en: Energy and Industry
+  courses:
+  - code: E01
+    zh: 能量之源：从恒星辐射到矿床
+    en: Energy Origins from Stellar Radiation to Mineral Deposits
+  - code: E02
+    zh: 自然约束：能量、环境容量与土地
+    en: Natural Constraints on Energy, Environmental Capacity and Land
+  - code: E03
+    zh: 能源账本：统计与平衡表
+    en: Energy Accounts · Statistics and Balance Sheets
+  - code: E04
+    zh: 能源政治：贸易、安全与转型
+    en: Energy Politics · Trade, Security and Transition
+  - code: E05
+    zh: 化石能源开发与项目评估
+    en: Fossil Fuel Development and Project Evaluation
+  - code: E06
+    zh: 煤油气化工原理与产业链经济
+    en: Coal, Oil and Gas Chemicals and Their Value Chains
+  - code: E07
+    zh: 可再生能源开发与项目评估
+    en: Renewable Energy Development and Project Evaluation
+  - code: E08
+    zh: 核技术与核能项目评估
+    en: Nuclear Technology and Project Evaluation
+  - code: E09
+    zh: 电力系统与电力市场
+    en: Power Systems and Electricity Markets
+  - code: E10
+    zh: 储能技术原理与经济计算
+    en: Energy Storage Technology and Economics
+  - code: E11
+    zh: 能源系统建模 · PyPSA
+    en: Energy System Modeling with PyPSA
+  - code: E12
+    zh: 数字能源与新型电力系统
+    en: Digital Energy and Emerging Power Systems
+  - code: E13
+    zh: 能源会计与财报分析
+    en: Energy Accounting and Financial Statement Analysis
+  - code: E14
+    zh: 能源金融与衍生品
+    en: Energy Finance and Derivatives
+  - code: E15
+    zh: 太空能源开发与项目评估
+    en: Space Energy Development and Project Evaluation
+- code: A
+  zh: 会计金融
+  en: Accounting and Finance
+  courses:
+  - code: A01
+    zh: 个人 · 家庭会计
+    en: Personal and Household Accounting
+  - code: A02
+    zh: 银行会计 I · 货币创造、准备金与支付清算
+    en: Bank Accounting I · Money Creation, Reserves and Settlement
+  - code: A03
+    zh: 银行会计 II · 准则、风险管理与银行案例
+    en: Bank Accounting II · Standards, Risk and Case Studies
+  - code: A04
+    zh: 影子银行会计 I · 牌照与金融生态
+    en: Shadow Banking I · Licensing and Financial Institutions
+  - code: A05
+    zh: 影子银行会计 II · 与产业投资
+    en: Shadow Banking II · Industrial Investment
+  - code: A06
+    zh: 影子银行会计 III · 地产与互联网金融
+    en: Shadow Banking III · Real Estate and Online Finance
+  - code: A07
+    zh: 公司会计 I
+    en: Corporate Accounting I
+  - code: A08
+    zh: 公司会计 II
+    en: Corporate Accounting II
+  - code: A09
+    zh: 公司会计 III
+    en: Corporate Accounting III
+  - code: A10
+    zh: 成本与管理会计
+    en: Cost and Management Accounting
+  - code: A11
+    zh: 财务报表分析
+    en: Financial Statement Analysis
+  - code: A12
+    zh: 税收与政府会计
+    en: Taxation and Government Accounting
+  - code: A13
+    zh: 主权会计学
+    en: Sovereign Accounting
+  - code: A14
+    zh: 会计信息系统
+    en: Accounting Information Systems
+  - code: A15
+    zh: 公司审计 · 内控与证据
+    en: Corporate Auditing · Internal Controls and Evidence
+  - code: A16
+    zh: 政府审计 · 预算与国企
+    en: Public Auditing · Budgets and State Enterprises
+  - code: A17
+    zh: 财务管理 I · 融资与资本结构
+    en: Financial Management I · Financing and Capital Structure
+  - code: A18
+    zh: 财务管理 II · 投资与估值
+    en: Financial Management II · Investment and Valuation
+  - code: A19
+    zh: 战略分析与管理
+    en: Strategic Analysis and Management
+  - code: A20
+    zh: 做市商原理与高频交易分析
+    en: Market Making and High-Frequency Trading
+  - code: A21
+    zh: 比特币与智能合约原理
+    en: Bitcoin and Smart Contracts
+  - code: A22
+    zh: 一级市场与链上资产发行实验
+    en: Primary Markets and On-Chain Asset Issuance Lab
+  - code: A23
+    zh: 衍生品、互换与复杂金融合约
+    en: Derivatives, Swaps and Complex Financial Contracts
+- code: S
+  zh: 社会 · 心理与行为
+  en: Society, Psychology and Behavior
+  courses:
+  - code: S01
+    zh: 心理与行为分析 Ⅰ · 心理
+    en: Psychology and Behavior I · Psychology
+  - code: S02
+    zh: 心理与行为分析 Ⅱ · 行为
+    en: Psychology and Behavior II · Behavior
+  - code: S03
+    zh: 营销学
+    en: Marketing
+  - code: S04
+    zh: 管理学
+    en: Management
+  - code: S05
+    zh: 谈判与议价
+    en: Negotiation and Bargaining
+  - code: S06
+    zh: 选择与道德
+    en: Choice and Ethics
+  - code: S07
+    zh: 社会分析
+    en: Social Analysis
+- code: P
+  zh: 思想政治与法律
+  en: Political Thought and Law
+  courses:
+  - code: P01
+    zh: 主权个人与网络国家
+    en: The Sovereign Individual and the Network State
+  - code: P02
+    zh: 中国政治经典
+    en: Chinese Political Classics
+  - code: P03
+    zh: 西方政治经典
+    en: Western Political Classics
+  - code: P04
+    zh: 马克思主义原典
+    en: Original Marxist Texts
+  - code: P05
+    zh: 政治的逻辑
+    en: The Logic of Politics
+  - code: P06
+    zh: 军事与国防
+    en: Military Affairs and National Defense
+  - code: P07
+    zh: 近现代史与毛泽东思想
+    en: Modern Chinese History and Mao Zedong Thought
+  - code: P08
+    zh: 改革开放与新时代：历史与思想
+    en: Reform, Opening Up and the New Era
+  - code: P09
+    zh: 政治系统与网络分析
+    en: Political Systems and Network Analysis
+  - code: P10
+    zh: 法律法规大纲（一）·体系与版本（二）·毕业前的重读
+    en: Laws and Regulations · Structure, Versions and a Final Review
+  - code: P11
+    zh: 行测、申论与面试
+    en: Civil Service Aptitude, Essay and Interview Preparation
+  - code: P12
+    zh: 公务员基本素质通论
+    en: Core Competencies for Civil Servants
+  - code: P13
+    zh: 政商社交场景博弈分析
+    en: Game Theory in Government–Business Interactions
+  - code: P14
+    zh: 腐败案例与监察审计制度
+    en: Corruption Cases, Supervision and Auditing
+  - code: P15
+    zh: 执法、司法、辩护
+    en: Law Enforcement, Adjudication and Defense
+- code: I
+  zh: 信息技术专业
+  en: Information Technology
+  courses:
+  - code: I01
+    zh: 计算机系统与网络
+    en: Computer Systems and Networks
+  - code: I02
+    zh: 通信原理与无线系统
+    en: Communications and Wireless Systems
+  - code: I03
+    zh: 数据结构与算法
+    en: Data Structures and Algorithms
+  - code: I04
+    zh: 数据库原理与应用
+    en: Database Principles and Applications
+  - code: I05
+    zh: 凸优化与运筹学
+    en: Convex Optimization and Operations Research
+  - code: I06
+    zh: 统计计量与数据建模
+    en: Statistics, Econometrics and Data Modeling
+  - code: I07
+    zh: 系统分析设计与软件工程
+    en: Systems Design and Software Engineering
+  - code: I08
+    zh: 人机交互与产品验证
+    en: Human–Computer Interaction and Product Validation
+  - code: I09
+    zh: 数据工程与信息安全
+    en: Data Engineering and Information Security
+  - code: I10
+    zh: 因果推断与实验设计
+    en: Causal Inference and Experimental Design
+  - code: I11
+    zh: 动态系统与控制
+    en: Dynamic Systems and Control
+  - code: I12
+    zh: 生产运作与 ERP
+    en: Operations Management and ERP
+  - code: I13
+    zh: 管理系统模拟
+    en: Management System Simulation
+  - code: I14
+    zh: AI 算力系统构建
+    en: Building Computing Infrastructure for AI
+  - code: I15
+    zh: 深度学习与大语言模型前沿
+    en: Frontiers of Deep Learning and Large Language Models
+- code: R
+  zh: 成果认定
+  en: Learning Outcomes
+  courses:
+  - code: R01
+    zh: 运动原理
+    en: Principles of Exercise
+  - code: R02
+    zh: 体育锻炼
+    en: Physical Training
+  - code: R03
+    zh: 开源毕业设计 I · 学术论文与数据分析
+    en: Open-Source Capstone I · Research and Data Analysis
+  - code: R04
+    zh: 开源毕业设计 II · 工程、网站与应用
+    en: Open-Source Capstone II · Engineering, Websites and Applications
+  - code: R05
+    zh: 量化交易与投资组合管理
+    en: Quantitative Trading and Portfolio Management
+  - code: R06
+    zh: 哲学阅读 · 金刚经
+    en: Philosophy Reading · The Diamond Sutra
+  - code: R07
+    zh: 性学研究与实践
+    en: Sexology Research and Practice
+- code: ING
+  zh: 问题与实践
+  en: Public Issues and Practice
+  courses:
+  - code: ING01
+    zh: 权力账与政策分录
+    en: Accounting for Authority and Policy Decisions
+  - code: ING2
+    zh: 发展理念、规划调控与体制改革
+    en: Development Strategy, Planning and Institutional Reform
+  - code: ING3
+    zh: 人口与户籍制度
+    en: Population and Household Registration
+  - code: ING4
+    zh: 土地与三农
+    en: Land, Agriculture, Rural Areas and Farmers
+  - code: ING5
+    zh: 城镇化与公共设施建设
+    en: Urbanization and Public Infrastructure
+  - code: ING6
+    zh: 产业政策与实体经济
+    en: Industrial Policy and the Real Economy
+  - code: ING7
+    zh: 社会保障体系
+    en: Social Security Systems
+  - code: ING8
+    zh: 政治实践
+    en: Political Practice

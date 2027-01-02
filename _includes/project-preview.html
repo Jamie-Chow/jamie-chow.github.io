@@ -1,0 +1,16 @@
+{% assign featured = include.items | where: "featured", true %}
+<section class="project-preview" id="project-preview">
+  <div class="preview-heading">
+    <h2>
+      <span data-lang-block="en">Selected Projects</span><span data-lang-block="zh">开发项目精选</span>
+    </h2>
+    <a class="catalog-link" target="_self" href="#project-index"><span data-lang-block="zh">查看全部 {{ include.items.size }} 项</span><span data-lang-block="en">View all {{ include.items.size }} projects</span> ↓</a>
+  </div>
+  {% for project in featured %}
+    <article>
+      {% include project-images.html item=project %}
+      <h3><a target="_self" href="{% if project.featured_detail %}{{ project.link | relative_url }}{% else %}#{{ project.id }}{% endif %}"><span data-lang-block="zh">{{ project.zh }}</span><span data-lang-block="en">{{ project.en | escape }}</span>&nbsp;↗</a></h3>
+      <p><span data-lang-block="zh">{{ project.stat_zh }}</span><span data-lang-block="en">{{ project.stat_en }}</span></p>
+    </article>
+  {% endfor %}
+</section>

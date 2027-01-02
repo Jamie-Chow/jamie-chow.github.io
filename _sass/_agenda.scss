@@ -1,0 +1,28 @@
+.paper-card[id] { scroll-margin-top: 6rem; }
+.research-statement p {
+  max-width: 60rem;
+  margin: .85rem 0;
+  font-size: .96rem;
+  line-height: 1.8;
+}
+.paper-card:target { border-color: var(--gold); }
+
+.research-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem 1.5rem;
+  font: 600 .86rem/1.55 var(--sans);
+  a { border-color: var(--gold); }
+}
+@media (max-width: 46rem) {
+  .research-links { gap: .5rem 1rem; }
+}
+
+#study-paths { scroll-margin-top: 6rem; }
+.study-example {
+  margin: 1.25rem 0;
+  padding: .25rem 0 .3rem 1rem;
+  border-left: 3px solid var(--gold);
+  h3 { margin: 0; font: 600 1.1rem/1.5 var(--serif); color: var(--navy); }
+  p { margin: .55rem 0; }
+}

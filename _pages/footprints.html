@@ -1,0 +1,63 @@
+---
+permalink: /footprints/
+title: "My Cyber Footprints · 我的赛博足迹"
+excerpt: "Jamie Chow’s personal record of films and TV series watched and games played, with maps of their settings."
+author_profile: true
+---
+{% assign exhibit = site.data.footprint_overview %}
+{% assign n = exhibit.totals %}
+<div id="cyber-atlas" class="ca">
+  <header class="ca-hero">
+    <img class="ca-world-art" src="{{ '/assets/footprints/data/world.webp' | relative_url }}" alt="" width="1600" height="750" fetchpriority="high">
+    <div class="ca-hero-copy">
+      <h1><span data-lang-block="zh">我的赛博足迹</span><span data-lang-block="en">My Cyber Footprints</span></h1>
+      <p><span data-lang-block="zh">完整的「赛博足迹」资料库由我在本地维护。这里同步我看过的电影、追过的剧和玩过的游戏。点开地图，还能沿着地名回到作品里的故事。</span><span data-lang-block="en">I maintain the full Cyber Footprints database on my own computer. Here I share the films and series I’ve watched and the games I’ve played. The map takes you back to the places in those stories.</span></p>
+      <div class="ca-hero-links">
+        <a href="#catalog?type=film" target="_self"><span data-lang-block="zh">翻看我的片单</span><span data-lang-block="en">My watch history</span> ↗</a>
+        <a href="#catalog?type=game" target="_self"><span data-lang-block="zh">看我玩过的游戏</span><span data-lang-block="en">Games I’ve played</span> →</a>
+      </div>
+    </div>
+    <div class="ca-legend"><i></i><span data-lang-block="zh">这些作品中的地点</span><span data-lang-block="en">Settings in these works</span></div>
+  </header>
+  <div class="ca-stats">
+    <a href="#catalog?type=movie" target="_self"><strong>{{ n.movie }}</strong><span data-lang-block="zh">部看过的电影</span><span data-lang-block="en">Films watched</span></a>
+    <a href="#catalog?type=tv" target="_self"><strong>{{ n.tv }}</strong><span data-lang-block="zh">条已看剧集记录</span><span data-lang-block="en">Series and seasons watched</span></a>
+    <a href="#catalog?type=game" target="_self"><strong>{{ n.game }}</strong><span data-lang-block="zh">个玩过的游戏版本</span><span data-lang-block="en">Game editions played</span></a>
+    <a href="#map" target="_self"><strong>{{ n.places }}</strong><span data-lang-block="zh">处作品中的地点</span><span data-lang-block="en">Mapped settings</span></a>
+  </div>
+  <nav id="ca-nav" aria-label="足迹导航 / Footprints navigation">
+    {% assign names = 'overview|总览|Overview,catalog|片单与游戏|My collection,map|故事地图|Story map,campaigns|游戏战役|Campaigns,space|星际图|Star chart,time|双时间轴|Timelines' | split: ',' %}
+    {% for item in names %}{% assign words = item | split: '|' %}<a href="#{{ words[0] }}" data-view="{{ words[0] }}" target="_self"><span data-lang-block="zh">{{ words[1] }}</span><span data-lang-block="en">{{ words[2] }}</span></a>{% endfor %}
+  </nav>
+  <div id="overview" class="ca-home">
+    {% assign kinds = 'film,game' | split: ',' %}
+    {% for kind in kinds %}{% assign picks = exhibit.picks | where: 'type', kind %}
+    <section class="ca-personal-row">
+      <div class="ca-heading"><div><h2>{% if kind == 'film' %}<span data-lang-block="zh">我看过的影视</span><span data-lang-block="en">Films and series I’ve watched</span>{% else %}<span data-lang-block="zh">我玩过的游戏</span><span data-lang-block="en">Games I’ve played</span>{% endif %}</h2></div>
+        <a target="_self" href="#catalog?type={{ kind }}">{% if kind == 'film' %}<span data-lang-block="zh">全部 {{ n.film }} 部</span><span data-lang-block="en">All {{ n.film }} titles</span>{% else %}<span data-lang-block="zh">全部 {{ n.game }} 个版本</span><span data-lang-block="en">All {{ n.game }} editions</span>{% endif %} →</a>
+      </div>
+      <div class="ca-featured">
+        {% for work in picks %}
+        <a class="ca-work" href="#work/{{ work.id }}" target="_self">
+          <span class="ca-poster{% unless work.image %} ca-poster-empty{% endunless %}" aria-hidden="true">{% if work.image %}<img loading="lazy" alt="" src="{{ '/assets/footprints/data/' | append: work.image | relative_url }}" style="width:{{ work.columns | times: 100 }}%;height:{{ work.rows | times: 100 }}%;left:{{ work.col | times: -100 }}%;top:{{ work.row | times: -100 }}%">{% else %}<span>{{ work.zh | default: work.en | escape }}</span>{% endif %}</span>
+          <small>{% if kind == 'game' %}<span data-lang-block="zh">玩过</span><span data-lang-block="en">Played</span>{% elsif work.sub == '剧集' %}<span data-lang-block="zh">剧集</span><span data-lang-block="en">Series</span>{% else %}<span data-lang-block="zh">{{ work.sub | default: '影视' | escape }}</span><span data-lang-block="en">{% if work.sub == '电影' %}Film{% else %}Screen{% endif %}</span>{% endif %}{% if work.year %} · {{ work.year | escape }}{% endif %}</small>
+          <strong><span data-lang-block="zh">{{ work.zh | default: work.en | escape }}</span><span data-lang-block="en">{{ work.en | default: work.zh | escape }}</span></strong>
+        </a>
+        {% endfor %}
+      </div>
+    </section>{% endfor %}
+    {% if site.data.footprint_routes.size > 0 %}
+    <section class="ca-reading">
+      <h2><span data-lang-block="zh">沿着作品看地点</span><span data-lang-block="en">Follow a story on the map</span></h2>
+      {% for route in site.data.footprint_routes %}
+      <details data-guide="{{ route.key }}" data-work="{{ route.id }}" data-campaign="{{ route.campaign | escape }}"><summary><span data-lang-block="zh">{{ route.titleZh | escape }} · {{ route.zh | escape }}</span><span data-lang-block="en">{{ route.titleEn | escape }} · {{ route.en | escape }}</span></summary>
+        <p><span data-lang-block="zh">{{ route.scopeZh | escape }}</span><span data-lang-block="en">{{ route.scopeEn | escape }}</span></p>
+        <ol>{% for stop in route.stops %}<li data-stop="{{ stop.key }}" data-scene="{{ stop.i }}"><strong><span data-lang-block="zh">{{ stop.zh | escape }}</span><span data-lang-block="en">{{ stop.en | escape }}</span></strong> <span data-lang-block="zh">{{ stop.noteZh | escape }}</span><span data-lang-block="en">{{ stop.noteEn | escape }}</span> <a href="{{ stop.url | escape }}" rel="noopener"><span data-lang-block="zh">出处</span><span data-lang-block="en">Source</span> ↗</a></li>{% endfor %}</ol>
+        <a href="#map?work={{ route.id }}{% if route.campaign %}&amp;campaign={{ route.campaign | url_encode }}{% endif %}" target="_self"><span data-lang-block="zh">进入作品地图</span><span data-lang-block="en">Open work map</span> →</a>
+      </details>{% endfor %}
+    </section>{% endif %}
+    <noscript>{% include footprint-shelf.html %}</noscript>
+  </div>
+  <div id="ca-panel" hidden></div>
+</div>
+<script defer src="{{ '/assets/footprints/exhibit.js' | relative_url }}"></script>

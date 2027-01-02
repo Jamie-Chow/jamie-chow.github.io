@@ -1,0 +1,175 @@
+# ============================================================================
+# 研究实践与经历 —— 中英双语单一数据源
+# ============================================================================
+
+experience:
+  - id: practice
+    zh: 研究实践
+    en: Research Practice
+    entries:
+      - zh: "**2025 年 · 链上非法资金追踪**　与河北省公安厅刑警总队办案人员合作，参与 6 起案件的链上资金追踪和交易所调证申请，整理分析材料。"
+        en: "**2025 · On-chain investigations**　I worked with investigators from the Hebei Provincial Department of Public Security on six cases, tracing funds on-chain, preparing requests for exchange records and documenting the findings."
+      - zh: "**企业与交易所调研**　跟随导师走访华为、盛邦安全、国家电网相关单位、国家管网西气东输分公司、联合石化、上海石油天然气交易中心、上海期货交易所等。我负责记录访谈、整理录音并撰写调研报告。"
+        en: "**Fieldwork at companies and exchanges**　I joined my supervisor on visits to technology firms, power utilities, energy companies and exchanges, including Huawei, State Grid units, Unipec and the Shanghai Futures Exchange. I documented interviews and wrote field reports."
+      - zh: "**2021–2023 年 · 中国石油大学（北京）区块链金融研究中心**　作为研究成员，参与《元宇宙金融基础设施：DeFi 九讲》中以太坊主链、二层技术和 DeFi 协议相关章节的撰写与校对，并与各高校区块链社团联络。"
+        en: "**2021–2023 · Blockchain Finance Research Center, China University of Petroleum, Beijing**　I helped write and edit chapters on Ethereum, layer-two networks and DeFi protocols for a book on decentralized finance. I also coordinated with university blockchain societies."
+  - id: internship
+    zh: 实习
+    en: Internship
+    entries:
+      - zh: "**国家能源集团科学技术研究总院新能源技术研究中心**　2021 年担任数据库维护员。在田亚峻教授指导下，我维护煤矿、石化、化工和发电企业数据库，并用泛能源大数据库制作可视化图表。"
+        en: "**CHN Energy Investment Group (CHN Energy)**　In 2021, I worked as a database intern at the National Institute of Clean-and-Low-Carbon Energy (NICE), the group’s research institute. At its New Energy Technology Research Center, I maintained company databases and visualized data on coal mining, petrochemicals, chemicals and power generation under Prof. Yajun Tian’s supervision."
+
+conferences:
+  - year: 2026
+    zh: 《中国国家资产负债表2026》新书发布暨存量经济理论研讨会
+    en: Book Launch for China’s National Balance Sheet 2026 and Symposium on the Theory of a Stock-Based Economy
+    host_zh: 中国社会科学院国家金融与发展实验室国家资产负债表研究中心
+    host_en: Center for National Balance Sheets, National Institution for Finance & Development, Chinese Academy of Social Sciences
+
+  - year: 2026
+    zh: 存量—流量一致模型与现代货币理论研讨 · L. Randall Wray 专题讲座
+    en: Stock-Flow Consistent Models and Modern Monetary Theory · Lectures by L. Randall Wray
+    host_zh: 中央财经大学中国财政发展协同创新中心
+    host_en: Center for China Fiscal Development, Central University of Finance and Economics
+
+  - year: 2026
+    zh: 金融经济学冬季学校
+    en: Winter School in Financial Economics
+    host_zh: 清华大学五道口金融学院
+    host_en: PBC School of Finance, Tsinghua University
+
+  - year: 2026
+    zh: 宏观金融学术会议
+    en: Macro-Finance Conference
+    host_zh: 清华大学五道口金融学院 · 清华五道口冬季金融论坛
+    host_en: Tsinghua PBCSF Winter Finance Forum, PBC School of Finance, Tsinghua University
+
+  - year: 2026
+    zh: 地缘经济与国际经济学新趋势研讨会
+    en: conference on geoeconomics and new trends in international economics
+    host_zh: 清华大学五道口金融学院
+    host_en: PBC School of Finance, Tsinghua University
+
+  - year: 2025
+    zh: 第二十七届中国管理科学学术年会暨 2025 年中国优选法统筹法与经济数学研究会年会
+    en: 27th Chinese Annual Conference on Management Science and 2025 Annual Meeting of the Chinese Society of Optimization, Overall Planning and Economic Mathematics
+    host_zh: 哈尔滨工程大学
+    host_en: Harbin Engineering University
+
+  - year: 2025
+    zh: 2025 气候与能源金融国际会议（ICEF 2025）
+    en: International Conference on Climate and Energy Finance (ICEF 2025)
+    host_zh: 广州大学承办 · 佛山
+    host_en: Hosted by Guangzhou University in Foshan
+
+intro:
+  en: "Methods, tools, and platforms I use in empirical research, from data engineering to causal inference."
+  zh: "实证研究中使用的方法、工具与平台，涵盖数据工程到因果推断。"
+
+groups:
+  - name_en: "Programming & Data Engineering"
+    name_zh: "编程与数据工程"
+    items:
+      - en: "**Python** (proficient): data processing, econometric modeling, ML/DL; reusable empirical-research project templates organizing data, code, tables, figures, logs, and docs"
+        zh: "**Python**（熟练）：数据处理、计量建模、机器学习与深度学习；可复用的实证研究项目模板，一体化组织数据、代码、表格、图形、日志与文档"
+      - en: "**R, Stata and SQL** for statistical analysis and data preparation. I use **StatsPAI** to organise empirical research and **Pine Script** for TradingView indicators."
+        zh: "**R、Stata、SQL** 用于统计分析和数据整理，使用 **StatsPAI** 组织实证研究，以 **Pine Script** 编写 TradingView 指标。"
+      - en: "**Neo4j & Cypher**: graph databases for value-flow / cross-border payment network modeling"
+        zh: "**Neo4j 与 Cypher**：面向价值流网络与跨境支付网络建模的图数据库"
+      - en: "**Dune SQL**: on-chain data queries and analytics dashboards"
+        zh: "**Dune SQL**：链上数据查询与分析仪表盘"
+      - en: "**Git & GitHub**: version control and reproducible research pipelines"
+        zh: "**Git 与 GitHub**：版本控制与可复现研究流水线"
+      - en: "**HTML/CSS/JS**: academic web presence (this site is hand-built)"
+        zh: "**HTML/CSS/JS**：学术个人主页开发（本站即为手工搭建）"
+      - en: "**LaTeX**, Microsoft Office"
+        zh: "**LaTeX**、Microsoft Office"
+
+  - name_en: "Data Platforms & MCP"
+    name_zh: "数据平台与 MCP"
+    items:
+      - en: "**MCP (Model Context Protocol)**: building and integrating MCP tools to fetch economic & financial data for AI-assisted research workflows"
+        zh: "**MCP（模型上下文协议）**：开发并集成 MCP 工具获取经济金融数据，服务 AI 辅助的科研工作流"
+      - en: "**Wind** and **FRED** for Chinese financial series and U.S. macro-financial indicators."
+        zh: "**Wind、FRED** 用于获取中国金融数据与美国宏观金融指标。"
+      - en: "**Glassnode**: familiar with the platform and the interpretation of its on-chain metrics"
+        zh: "**Glassnode**：熟悉平台的使用及其链上指标的含义与解读"
+      - en: "**Bloomberg Terminal** (BMC certified), **DeFiLlama** (DeFi metrics), **TradingView** (market data)"
+        zh: "**Bloomberg 终端**（BMC 认证）、**DeFiLlama**（DeFi 指标）、**TradingView**（市场数据）"
+
+  - name_en: "System Dynamics & Simulation"
+    name_zh: "系统动力学与仿真"
+    items:
+      - en: "**System Dynamics**: **Vensim** and **PySD** for stock-flow modeling of monetary-energy-economic systems"
+        zh: "**系统动力学**：基于 **Vensim** 与 **PySD** 的货币—能源—经济系统存量流量建模"
+      - en: "Dissipative-structure modeling of industrial development (basis of my U.S. patent application)"
+        zh: "产业发展状态的耗散结构建模（美国专利申请的理论基础）"
+      - en: "Agent-based thinking: decomposing natural-language research tasks into agent-executable plans with auditable files, logs, and results"
+        zh: "智能体思维：将自然语言研究任务拆解为 Agent 可执行计划，并要求留下可审计的文件、日志与结果"
+
+  - name_en: "Machine Learning & Deep Learning"
+    name_zh: "机器学习与深度学习"
+    items:
+      - en: "**Full ML pipeline**: problem definition, feature engineering, train/validation/test splits, evaluation metrics, overfitting diagnostics, model interpretation"
+        zh: "**机器学习全流程**：问题定义、特征构造、训练/验证/测试切分、评价指标、过拟合诊断与模型解释"
+      - en: "**Architectures**: MLP, CNN, RNN, LSTM, GRU, seq2seq, Attention, Transformer — understood at the structural level, not by name"
+        zh: "**模型架构**：MLP、CNN、RNN、LSTM、GRU、seq2seq、注意力机制、Transformer——理解其核心结构，而非仅记名称"
+      - en: "**Applied models**: Random Forest, XGBoost, SHAP, BERTopic"
+        zh: "**应用模型**：随机森林、XGBoost、SHAP、BERTopic"
+      - en: "**LLM in research workflows**: pretraining, instruction tuning, alignment, RAG, function calling, MCP and tool use"
+        zh: "**科研工作流中的大语言模型**：预训练、指令微调、对齐、RAG、函数调用、MCP 与工具调用"
+
+  - name_en: "Causal Inference & Econometrics"
+    name_zh: "因果推断与计量经济学"
+    items:
+      - en: "**Identification**: RCT, DiD, PSM, IV, RD, Synthetic Control, **Double Machine Learning (DML)**, Causal Forests — knowing when each design applies, and distinguishing prediction from causal tasks"
+        zh: "**因果识别**：RCT、DiD、PSM、IV、RD、合成控制、**双重机器学习（DML）**、因果森林——掌握各自适用场景，区分预测任务与因果识别任务"
+      - en: "**Time series & spillovers**: LP-IV, SVAR-IV, TVP-VAR, Diebold-Yilmaz Spillover Index, DCC-GARCH, VECM, CoVaR/MES, Panel Threshold (Hansen 1999), Event Studies"
+        zh: "**时间序列与溢出分析**：LP-IV、SVAR-IV、TVP-VAR、Diebold-Yilmaz 溢出指数、DCC-GARCH、VECM、CoVaR/MES、面板门槛模型（Hansen 1999）、事件研究"
+      - en: "**Network analysis**: complex networks, PageRank, Louvain community detection, cascade failure simulation"
+        zh: "**网络分析**：复杂网络建模、PageRank、Louvain 社区发现、级联失效仿真"
+
+  - name_en: "AI-Augmented Research"
+    name_zh: "AI 增强科研"
+    items:
+      - en: "**AI-assisted development**　I use Grok Build, Grok Bot, ChatGPT, Doubao and WorkBuddy to write and debug code, automate data preparation and build research tools."
+        zh: "**AI 辅助开发**　我使用 Grok Build、Grok Bot、ChatGPT、豆包和 WorkBuddy 等工具编写和调试代码，自动整理数据，开发研究工具。"
+      - en: "**Publication-grade habits**: variable dictionaries, sample restrictions, robustness checks, result interpretation, replication packages, and human review checkpoints"
+        zh: "**发表级研究习惯**：变量字典、样本限制、稳健性检验、结果解释、复现包与人工审阅节点"
+
+  - name_en: "Languages"
+    name_zh: "语言"
+    items:
+      - en: "**Chinese**: Native"
+        zh: "**中文**：母语"
+
+certifications:
+  title_en: Honours & Certifications
+  title_zh: 荣誉与证书
+  items:
+    - period: '2025'
+      en: Academic Scholarship of the University of Chinese Academy of Sciences
+      zh: 中国科学院大学学业奖学金
+    - period: '2024'
+      en: National Grand Prize (graduate division) at the 10th National College Student Energy Economics Academic Creativity Competition
+      zh: 第十届全国大学生能源经济学术创意大赛研究生组全国特等奖
+    - period: '2023'
+      en: |-
+        **Bloomberg Market Concepts (BMC)** — Bloomberg
+
+        <a id="bmc-en" href="/files/certificates/bloomberg-bmc.pdf"><img src="/images/bloomberg-bmc.webp" width="500" loading="lazy" decoding="async" alt="Bloomberg Market Concepts completion certificate for Jamie Chow, 2023. Open the original PDF."></a>
+
+        [View original certificate (PDF)](/files/certificates/bloomberg-bmc.pdf)
+      zh: |-
+        **彭博市场概念证书（Bloomberg Market Concepts, BMC）** — Bloomberg
+
+        <a id="bmc-zh" href="/files/certificates/bloomberg-bmc.pdf"><img src="/images/bloomberg-bmc.webp" width="500" loading="lazy" decoding="async" alt="彭博市场概念结业证书，周家屹，2023 年。点击查看原始 PDF。"></a>
+
+        [查看证书原件（PDF）](/files/certificates/bloomberg-bmc.pdf)
+    - period: '2022'
+      en: National Scholarship
+      zh: 国家奖学金
+    - period: '2022'
+      en: Outstanding paper at Peking University’s National Development Youth Forum
+      zh: 北京大学国家发展研究院国家发展青年论坛优秀论文

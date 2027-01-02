@@ -1,0 +1,533 @@
+categories:
+  - { id: education, zh: "教学、阅读与学术数据库", en: "Learning, Reading & Research Databases" }
+  - { id: public, zh: 机构与公共事务, en: Public Affairs }
+  - { id: finance, zh: 经济与金融, en: Economics & Finance }
+  - { id: personal, zh: 个人记录, en: Personal Archive }
+
+items:
+  - id: shanhe
+    category: education
+    image: shanhe-campus.png
+    featured: true
+    zh: "山河大学 · 新经管学程"
+    en: "Worldwright University"
+    caption_zh: 山河大学官网首页
+    caption_en: Worldwright University home page
+    home_zh: "按先修关系编排 108 门课，设计跨学科学习路线。"
+    home_en: "Plan a course of study across finance, technology and energy using a map of 108 courses and their prerequisites."
+    summary_zh: "我正在筹建一所网络大学，在 AI 辅助下编写教材和课件。课程按知识的先后关系排列，学习者可在会计金融、信管技术和能源科技三条路线之间选课。例如，从家庭存款出发，可以一路学到银行清算、政府收支和主权会计。"
+    summary_en: "I’m building an online university and writing course materials with AI assistance. Learners follow prerequisites across accounting and finance, information systems and energy technology at their own pace. One route follows a household deposit through bank settlement, public finance and sovereign accounting."
+    data_zh: 新经管学程共 108 门，七个学科模块含 100 门课，另有 8 门 ING 实践课。教材可免费阅读，无需钱包。我正在本地测试 Proof of Learn 合约，计划让学习者自愿签名，将学习起止时间记录在链上并领取不可转让的课程勋章。
+    data_en: The curriculum combines 100 courses across seven modules with eight ING practice courses. Reading is free and requires no wallet. I’m testing a Proof of Learn contract locally so learners can opt to sign session times on the blockchain and claim nontransferable course badges.
+    stat_zh: 新经管学程 · 108 门课与链上学习证明
+    stat_en: 108 courses and on-chain learning records
+    link: /projects/shanhe/
+    featured_detail: true
+    link_zh: 查看 108 门课程、技能树与链上学习证明
+    link_en: Browse all 108 courses, the skill tree and Proof of Learn
+    views:
+      - image: shanhe-curriculum.png
+        label_zh: 课程体系
+        label_en: Curriculum
+        caption_zh: 山河大学 · 新经管与传统经管的课程比较、七个学科模块与三条学习路线
+        caption_en: Worldwright University · Curriculum comparison, seven modules and three study paths
+      - image: shanhe-energy-tree.png
+        label_zh: 课程技能树
+        label_en: Skill tree
+        caption_zh: 山河大学 · E14 能源金融与衍生品的先修课与推荐课程
+        caption_en: Worldwright University · Prerequisites and recommended courses for E14 Energy Finance and Derivatives
+    tree:
+      image: shanhe-tree.png
+      caption_zh: 山河大学 · 新经管学程的先修关系与学习路径示例
+      caption_en: Worldwright University · Sample prerequisites and learning paths
+
+  - id: journals
+    category: education
+    zh: 本地论文库与精读工作台
+    en: Local Research Library & Paper Reader
+    home_title_en: "Local Research Library"
+    home_zh: "检索十万余条文献，精读论文，从图表回查数据来源。"
+    home_en: "Search over 100,000 records offline, read reformatted papers and trace figures to their data sources."
+    summary_zh: 我借鉴 Zotero 的文献管理方式，把检索、论文重排和研究笔记整合到一个轻量的本地工作台。库中有 107,478 条题录，可按题名、作者或 DOI 检索。精读时，我可以从图表回查数据来源，再比较不同时期的研究如何选取样本和识别因果关系。
+    summary_en: Inspired by Zotero, I built a lightweight offline workspace for searching, reformatting and annotating papers. I can search 107,478 records by title, author or DOI, trace figures to their data sources and compare how studies select samples and identify causal effects over time.
+    datasets:
+      - label_zh: 中文期刊
+        label_en: Chinese journals
+        zh: 收录 36,947 条中文期刊题录，涵盖《经济研究》《管理世界》《中国社会科学》《清华金融评论》《求是》及其前身《红旗》，可按刊物和年份追踪研究议题的演变。
+        en: The 36,947 records include Economic Research Journal, Management World, Social Sciences in China, Tsinghua Financial Review, Qiushi and its predecessor Hongqi. I use the collection to track research topics by journal and year.
+      - label_zh: 美联储经济研究
+        label_en: Federal Reserve research
+        zh: 按美联储官网目录整理了 1971 至 2026 年的 FEDS、IFDP 和 FEDS Notes 三个系列，共 4,651 篇，可按主题对照研究论文与政策分析。
+        en: The collection covers 4,651 publications in the Federal Reserve’s FEDS, IFDP and FEDS Notes series from 1971 to 2026. I compare research papers and policy analyses on the same topic.
+      - label_zh: 英文顶刊
+        label_en: Web of Science
+        zh: 我按 UTD24 名单，从 Web of Science 整理了 24 种商科期刊的 47,998 条题录。为比较研究问题、方法与贡献，我用 29 个字段分析了 2015 至 2026 年经济学五大刊和金融学三大刊的 8,578 条记录。其中，金融学三大刊（JF、JFE、RFS）均在 UTD24 名单内。
+        en: I collected 47,998 Web of Science records from the 24 journals on the UTD24 list. To compare research questions, methods and contributions, I analyzed 8,578 records from the top five economics and top three finance journals across 29 fields for 2015–2026. The three finance journals — The Journal of Finance, Journal of Financial Economics and The Review of Financial Studies — all appear on the UTD24 list.
+    screenshot_gallery: true
+    views:
+      - image: papers-index.png
+        label_zh: 本地文献目录
+        label_en: Library catalog
+        caption_zh: 本地论文库 · 按题名、作者、期刊和年份筛选文献
+        caption_en: Local library · Search by title, author, journal and year
+      - image: papers-results.png
+        label_zh: 检索稳定币研究
+        label_en: Stablecoin search
+        caption_zh: 以“稳定币”检索中英文文献，查看题录与研究摘要
+        caption_en: A search for stablecoin research with bilingual records and summaries
+      - image: papers-reader.png
+        label_zh: 美联储论文精读
+        label_en: Reading a Fed note
+        caption_zh: FEDS Notes ·《2025 年的稳定币》中文重排正文、目录与旁注
+        caption_en: FEDS Notes · Stablecoins in 2025 with Chinese text, section navigation and margin notes
+      - image: papers-figure.png
+        label_zh: 图表与数据来源
+        label_en: Chart and sources
+        caption_zh: 稳定币市值图 · 对照图注、数据来源和原文段落
+        caption_en: Stablecoin market capitalization · Figure, data source and surrounding text
+
+  - id: opengov
+    category: public
+    image: opengov-institutions.png
+    featured: true
+    zh: OpenGov 中国机构与官员图谱
+    en: OpenGov China
+    caption_zh: OpenGov · 中央组织部的机构关系与历任职务
+    caption_en: OpenGov · Organization Department structure and appointments
+    second:
+      image: opengov-geography.png
+      caption_zh: OpenGov · 张家口市地图、领导班子与历任记录
+      caption_en: OpenGov · Zhangjiakou map, local leadership and past appointments
+    home_zh: "追踪 1949 年以来的机构变迁和县处级及以上官员的任职经历。"
+    home_en: "Trace institutional changes and the careers of Chinese officials at county level and above since 1949."
+    summary_zh: "一条任免消息里的部门，十年前叫什么？我把党政机关、军队、央企、社会组织、高校和医院与负责人、政策和财政收支关联起来。按日期检索可查当时的机构设置，区分改名和撤销后同名新设，也能从地图进入地方任职档案。"
+    summary_en: "What was a department called ten years before an appointment was announced? I link Party and government bodies, military units, state enterprises, civic groups, universities and hospitals to their leaders, policies and finances. Dated charts distinguish a name change from the creation of a new body with an old name. The map opens local appointment records."
+    data_zh: "机构目录分 20 组，共 5,674 条。政务院和国务院机构图按变动日期分为 111 期。人物索引含 76,872 份候选档案、133,993 条观察记录。我仍在核对同名人物和任职起止日期，离任时间缺失的记录保留为待核。"
+    data_en: "The directory contains 5,674 entries in 20 groups. The Government Administration Council and State Council charts cover 111 periods. The index contains 76,872 candidate profiles and 133,993 observations. I am checking namesakes and term dates. An unknown end date remains unverified."
+    stat_zh: "76,872 份候选档案 · 133,993 条观察记录"
+    stat_en: "76,872 candidate profiles · 133,993 observations"
+
+  - id: ministries
+    category: public
+    zh: 国务院各部委官网数据与政策本地化
+    en: Local Archive of State Council Data and Policies
+    home_title_zh: "国务院部委政策与数据档案"
+    home_title_en: "State Council Policy Archive"
+    home_zh: "按部门和日期检索国务院所有部委的政策和统计数据。"
+    home_en: "Search policies, statistics and budgets from all State Council ministries and commissions by agency and date."
+    summary_zh: 这个项目覆盖国务院所有部委的官方网站。我把各部门公开的政策文件、政策解读、统计数据和财政预决算保存在本地，按发布机构和日期建立索引。研究宏观政策时，我可以把中国人民银行的货币政策文件和金融统计，与财政部同期公布的财政收支数据放在一起分析。
+    summary_en: The archive covers the official websites of all ministries and commissions under China’s State Council. I index policy documents, official explanations, statistical releases, budgets and final accounts by agency and date. I can study monetary policy documents and financial statistics from the People’s Bank of China alongside revenue and expenditure data from the Ministry of Finance.
+    data_zh: 网站目录以中国政府网列出的 80 个入口为基础。每条记录保留发布机构、发布日期、原始网址和采集时间，便于追溯政策原文和核对统计口径。
+    data_en: The directory starts with 80 links listed on China’s central government portal. Each record preserves the issuing agency, publication date, source URL and collection time so I can verify the original wording and statistical definitions.
+    screenshot_gallery: true
+    views:
+      - image: ministries-pboc.jpg
+        label_zh: 人民银行
+        label_en: People’s Bank of China
+        caption_zh: 中国人民银行调查统计司 · 按年份查看社会融资规模、货币统计和金融机构信贷收支报表
+        caption_en: People’s Bank of China · Annual timeline of aggregate financing, monetary statistics and financial institutions’ credit reports
+      - image: ministries-miit.jpg
+        label_zh: 工信部
+        label_en: MIIT
+        caption_zh: 工业和信息化部 · 按行业和年份浏览 2000 至 2026 年的 20 类数据，共 4,686 条
+        caption_en: Ministry of Industry and Information Technology · 4,686 records across 20 categories, organized by industry and year from 2000 to 2026
+      - image: ministries-nbs.jpg
+        label_zh: 国家统计局
+        label_en: National Bureau of Statistics
+        caption_zh: 国家统计局 · 对照 503 个统计类别在 1949 至 2026 年间的数据覆盖情况
+        caption_en: National Bureau of Statistics · Annual coverage of 503 statistical categories from 1949 to 2026
+
+  - id: gis
+    category: public
+    zh: GIS 与卫星影像
+    en: GIS & Satellite Imagery
+    home_title_zh: "北京用地与卫星影像"
+    home_title_en: "Land Use in Beijing"
+    home_zh: "用卫星影像核对北京各地块的边界和用途。"
+    home_en: "Map land use and verify parcel boundaries in Beijing with satellite imagery."
+    summary_zh: 我正在构建北京市用地 AOI（兴趣区域）数据集。研究一块地如何使用时，我先沿影像中可辨认的边界圈出范围，再核对范围内的建筑、道路和其他地表特征。
+    summary_en: I’m building a land-use dataset for Beijing. I trace the outlines of areas of interest on satellite imagery, then examine the buildings, roads and other visible features inside each boundary.
+    data_zh: "我想先选一处公共设施，把图上的用地边界与公开的建设支出、资产和负债记录对照起来。影像能帮助判断用地范围，权属和估值还需要查证登记与财务资料。"
+    data_en: "I want to start with one public facility and match its mapped site to published construction expenditure, assets and liabilities. Imagery helps establish the physical footprint. Ownership and valuation require registry and financial records."
+
+  - id: banking
+    category: finance
+    image: bank.jpg
+    featured: true
+    zh: 主权会计学与银行工作台
+    en: Sovereign Accounting & Banking
+    caption_zh: 全球金融机构地图与国别目录
+    caption_en: Global financial institution map and country directory
+    home_zh: "比较 125 个经济体的对外资产负债，追踪跨境资金流动。"
+    home_en: "Compare external assets and liabilities across 125 economies and trace cross-border payments."
+    summary_zh: "我从稳定币申购和赎回出发，搭建了一个并排查看央行、财政与商业银行账目的原型。接下来想把美联储、中国人民银行与商业银行报表中的科目逐项对应起来，追踪一笔支付怎样改变存款、准备金和对外债权。"
+    summary_en: "My work on stablecoin issuance and redemption led to a prototype for comparing central bank, treasury and commercial bank accounts. I want to match reporting items across the Federal Reserve, the People’s Bank of China and commercial banks to trace shifts in deposits, reserves and external claims after a payment."
+    data_zh: 主权会计学资料覆盖 125 个经济体。美国商业银行库按资产规模将 3,849 家银行分为六组，另设前 100 家银行的子表。宏观报表包括美联储 H.8、H.4.1 和中国人民银行报表。
+    data_en: The sovereign accounts cover 125 economies. I group 3,849 US commercial banks into six tiers by asset size and maintain a separate top-100 list. Aggregate data include Federal Reserve H.8 and H.4.1 releases and statements from the People’s Bank of China.
+    stat_zh: 125 个经济体 · 3,849 家美国商业银行
+    stat_en: 125 economies · 3,849 US banks
+
+  - id: development
+    category: finance
+    image: china-development.png
+    zh: 中国土地、基建与能源投融资
+    en: Financing Land, Infrastructure and Energy in China
+    caption_zh: 从复式记账看中国发展 · 专题报告、分录推演与章节课件
+    caption_en: China’s development through double-entry bookkeeping · Reports, worked examples and lecture slides
+    home_title_en: "Financing Development in China"
+    home_zh: "追踪土地、基建和能源项目的资金来源与偿债责任。"
+    home_en: "Trace funding and repayment obligations for land, infrastructure and energy projects."
+    summary_zh: 一笔基建投资从哪里来，最后由谁还款？我把地方政府、银行、企业和农户的资产负债表并排展示，沿土地权利流转、财政拨款和银行贷款，核对资金与偿债责任的变化。
+    summary_en: Who funds a new infrastructure project, and who repays the debt? I compare the accounts of local governments, banks, firms and rural households as land rights change hands, governments disburse funds and banks issue loans.
+    data_zh: 四卷专题涵盖土地制度史、三权分置、城市化与基础设施、房地产发展史。基建卷涉及 33 个主体，房地产卷梳理 38 个节点和 28 项政策。另有工分分配、经营权融资、基建投资和住房交易四个互动算例。能源投资案例仍在整理。
+    data_en: The four volumes cover land tenure, the separation of rural land rights, urban infrastructure and housing. The infrastructure volume tracks 33 parties. The housing timeline connects 38 milestones to 28 policies. Four interactive examples cover work points, financing against land rights, infrastructure investment and home purchases. I’m compiling energy cases.
+    link: "/projects/shanhe/#study-paths"
+    link_zh: "查看山河大学的基建融资案例"
+    link_en: "See the infrastructure finance lesson"
+
+  - id: simulation
+    category: public
+    image: sim.jpg
+    zh: 政商交易模拟工作台
+    en: Government–Business Decision Simulator
+    caption_zh: 同一案例的企业与政府双视角
+    caption_en: Two perspectives on a single case
+    home_title_en: "Government–Business Simulator"
+    home_zh: "分别从政府和企业的角度模拟采购、供地与融资决策。"
+    home_en: "Compare how public officials and firms approach procurement, land allocation and credit decisions."
+    summary_zh: "同一项工程，企业申请付款和政府审核拨款时，双方各自掌握哪些信息？我参考纪实作品和公开案件改编虚构场景，让学习者切换角色，比较授权、凭证和资金流向如何影响决策。"
+    summary_en: "What can a contractor see when requesting payment, and what can an official verify before releasing it? I draw on nonfiction and published case records to create fictional exercises in which learners switch roles and compare evidence, authority and payments."
+    data_zh: "本地共有 24 组、296 个场景，对应 592 道双角色练习。每局还包括 5 组证据研判和四轮连续决策。不同选择可以导向同一结果，场景数按独立故事统计。"
+    data_en: "The local collection covers 296 scenarios in 24 groups, with 592 role-specific exercises. Each scenario includes five evidence checks and four rounds of decisions. Multiple paths through one story count as a single scenario."
+
+  - id: civil-service
+    category: public
+    zh: 仕途 · 中国公务员发展模拟器
+    en: Shitu · A Civil Service Career in China
+    home_zh: 从县政府办公室的试用期开始，练习核实调研数据、起草会议纪要、协调科室分工。
+    home_en: Start your first job in a county government office. Check survey figures, draft minutes and negotiate who takes the lead.
+    summary_zh: 会上说好由你「配合摸排」，隔壁科室发来的纪要却写成了「牵头完成」。你会回一句「收到」吗？我把中国公务员的日常工作做成了角色扮演游戏《仕途》。你从县政府办公室的试用期开始，每章做三次选择，回头看哪一步改变了事情的走向。
+    summary_en: You agreed to help with a survey. The minutes arrive from the next office and put you in charge. Do you reply “Noted”? In Shitu, a role-playing game I built about China’s civil service, you start on probation in a county government office. Each chapter gives you three decisions and a chance to see how they shaped the outcome.
+    datasets:
+      - label_zh: 小说人物与对话
+        label_en: Characters and dialogue
+        zh: 我为 84 部官场与现实题材作品中的人物整理了 106 份履历、782 条经历。沿着池大为的 14 条经历，可以回到《沧浪之水》对读他在不同职位上的言行。对话库还收录了武侠等题材，共有 320,935 条记录，可以先试着接话，再展开原句。
+        en: I compiled 106 character profiles and 782 career entries from 84 works of fiction. The 14 entries for Chi Dawei in Canglang zhi Shui link back to passages showing how his conduct changes with his rank. The wider corpus includes martial arts fiction and holds 320,935 dialogue records. Try writing a reply before revealing the original line.
+      - label_zh: 县政府办公室
+        label_en: County office assignments
+        zh: 三章任务分别要你核实调研稿里的数字、协调两个科室的分工、处理项目验收时熟人的请托。我把山河大学 P12 课程的练习编成六条技能线，共 30 个节点，配有 39 个实务场景。
+        en: In three assignments you verify figures in a report, settle responsibilities between offices and respond to a friend asking for a favor during a project review. The exercises for Worldwright University’s P12 course span six areas, 30 skills and 39 workplace scenarios.
+      - label_zh: 接话演武场
+        label_en: Response practice
+        zh: 「上月办结率九成，为什么还有 6 人在等？」给自己 30 秒回答，再对照三档答法和讲评，从五个角度自评。练习涵盖 59 种沟通手法、365 张练习卡（含变体）和两套连续推演。
+        en: “If you closed 90% of cases last month, why are six people still waiting?” Take 30 seconds to answer, compare three sample replies with commentary and rate your response on five criteria. The exercises cover 59 communication techniques, 365 cards including variations and two extended scenarios.
+    screenshot_gallery: true
+    views:
+      - image: civil-service-people.png
+        label_zh: 人物履历
+        label_en: Character files
+        caption_zh: 池大为从省厅办公室走到厅长，14 条经历可以逐条回查。
+        caption_en: Follow 14 entries in Chi Dawei’s career, from the general office to department head.
+      - image: civil-service-novel.png
+        label_zh: 原书档案
+        label_en: Source text
+        caption_zh: 打开《沧浪之水》，沿履历表中的章节和行号回到原文。
+        caption_en: Chapter and line references in Chi Dawei’s profile lead back to the novel.
+      - image: civil-service-corpus.png
+        label_zh: 对话分析
+        label_en: Dialogue corpus
+        caption_zh: 从 320,935 条对话记录中按议题、表达功能和场合筛选，182,870 条可定位到原文段落。
+        caption_en: Filter 320,935 dialogue records by topic, purpose and setting. Of these, 182,870 link to a specific passage.
+      - image: civil-service-home.png
+        label_zh: 初次赴任
+        label_en: First posting
+        caption_zh: 从县政府办公室的三章任务中任选一章，查看进度与职级。
+        caption_en: Choose one of three county office assignments and track your progress and rank.
+      - image: civil-service-mission.png
+        label_zh: 谁来牵头
+        label_en: Who leads?
+        caption_zh: 从「配合摸排」到「牵头完成」，会议纪要改了几个字，你准备怎么回？
+        caption_en: A change to the minutes puts you in charge of the survey. How will you respond?
+      - image: civil-service-skill.png
+        label_zh: 六项能力
+        label_en: Skill tree
+        caption_zh: 六条技能线各有五个节点，点开节点查看练习和课程。
+        caption_en: Each of the six skill areas has five nodes. Open any node to see the exercises and course materials.
+      - image: civil-service-talk.png
+        label_zh: 接话演武场
+        label_en: Timed reply
+        caption_zh: 100 件办完 90 件，涉及的 80 人中还有 6 人在等。你会怎样向检查组解释？
+        caption_en: Your office closed 90 of 100 cases, yet six of the 80 applicants are still waiting. What would you tell the inspectors?
+      - image: civil-service-review.png
+        label_zh: 三档复盘
+        label_en: Compare replies
+        caption_zh: 三个回答中，哪一句交代了分母，哪一句只保证了数字是最新的？
+        caption_en: Which reply explains the denominator, and which simply says the figures are up to date?
+      - image: civil-service-chain.png
+        label_zh: 连续推演
+        label_en: Seven rounds
+        caption_zh: 《塌了的数据》从会上报错增长率开始，接下来的一个月里要应对七轮追问。
+        caption_en: A mistaken growth rate at a meeting sets off seven exchanges over the following month.
+
+  - id: faculty
+    category: education
+    image: faculty.jpg
+    zh: 中美欧高校教师工作台
+    en: Faculty Atlas of China, the US and Europe
+    caption_zh: 美国高校子库的学院目录与核验进度
+    caption_en: School directory and verification dashboard for the US collection
+    home_title_en: "University Faculty Directory"
+    home_zh: "按院校与学科查阅教师的研究方向和代表作。"
+    home_en: "Compare faculty interests, career paths and publications across universities in China, the U.S. and Europe."
+    summary_zh: 一位教师可能同时在多个院系任职。我按大学、学院和个人主页核对人文、社科、经济与管理领域的教师资料，把同一人的不同任职关联起来，保留各自的来源。
+    summary_en: Faculty members often hold appointments in more than one department. I check institutional directories and personal pages across the humanities, social sciences, economics and management, linking each appointment to the person and its source.
+    data_zh: "中美欧目录合计近 10 万条。美国子库有 24 所大学、106 个学院，18,550 条任职记录对应 18,248 位教师。目前完成了哈佛商学院的首轮逐人梳理，其他院系仍待细查。"
+    data_en: "The directory has nearly 100,000 records. Its U.S. subset links 18,550 appointments to 18,248 people at 106 schools across 24 universities. I completed a first profile-by-profile review at Harvard Business School. The other schools still await that level of review."
+
+  - id: bloomberg
+    category: education
+    image: bmc.jpg
+    zh: Bloomberg 教学视频与双语学习台
+    en: Bloomberg Market Concepts Study Desk
+    caption_zh: 双语课程目录与字幕时间点
+    caption_en: Bilingual course outline and timestamped subtitles
+    home_zh: "对照中英文字幕学习金融概念和彭博终端操作。"
+    home_en: "Search bilingual subtitles to replay a lesson and look up the Bloomberg Terminal functions it covers."
+    summary_zh: 我把 Bloomberg Market Concepts 按课剪辑，逐句对齐中英文字幕。学习一个概念时，可以通过字幕搜索跳到讲解位置，反复听原句，再查对应的 Bloomberg 终端功能。
+    summary_en: I edit Bloomberg Market Concepts lessons and align English and Chinese subtitles with the audio. I can search for a term, replay its explanation and look up the corresponding Bloomberg Terminal function.
+    data_zh: 本地有 30 段视频、30 份 SRT 字幕，共 7,567 条时间轴记录。另有终端功能索引，以及实值、虚值与期权行权机制的学习笔记。课程视频仅供个人学习。
+    data_en: My private study archive contains 30 videos and 30 SRT files with 7,567 timed cues. It also includes a terminal function index and notes on option moneyness and exercise.
+    link: /files/certificates/bloomberg-bmc.pdf
+    link_zh: 查看 BMC 证书原件（PDF）
+    link_en: View BMC certificate (PDF)
+
+  - id: reading
+    category: education
+    zh: 书籍与论文数字重排
+    en: Digital Editions of Books & Papers
+    home_zh: "对照阅读古籍、小说和论文的原文、译文与批注。"
+    home_en: "Read books and papers alongside translations, notes and diagrams."
+    summary_zh: 读长篇小说，隔了几十回再遇到一个人，怎么找回他和其他人的关系？我把人物、事件和财务往来连回原文。读史书时，可以把家族关系图放在史料旁边。读经济学论文时，可以同时查看原文与图解。
+    summary_en: When a character reappears many chapters later, how do I remember their connections? I link people, events and transactions to the passages where they appear. In history books I place kinship diagrams beside the sources. In economics papers I pair the text with illustrated notes.
+    data_zh: 本地书库主目录有 41 份 HTML 文档，包括作品、专题和附录。《红楼梦》可按 120 回检索，《孙子兵法》按十三篇逐段对读，《网络国家》支持中英对照和音频跟读。
+    data_en: The local collection contains 41 HTML documents, including books, topical studies and appendices. I can search 120 chapters of Dream of the Red Chamber, compare parallel texts across all thirteen chapters of The Art of War and follow The Network State in English and Chinese with audio.
+    screenshot_gallery: true
+    views:
+      - image: books-sunzi.png
+        label_zh: 孙子兵法 · 古今对照
+        label_en: The Art of War
+        caption_zh: 《孙子兵法》始计篇 · 逐段对照原文和今译
+        caption_en: The Art of War · The first chapter with a parallel modern Chinese translation
+      - image: books-dao.png
+        label_zh: 道德经 · 版本校读
+        label_en: Daodejing
+        caption_zh: 《道德经》· 原文、今译、版本与注释对读
+        caption_en: Daodejing · Text, modern translation, variants and commentary
+      - image: books-diamond.png
+        label_zh: 金刚经 · 章句导读
+        label_en: Diamond Sutra
+        caption_zh: 《金刚经》· 从分章目录阅读经文、白话译文与导读
+        caption_en: Diamond Sutra · Chapter navigation, translation and commentary
+      - image: books-network.png
+        label_zh: 网络国家 · 双语听读
+        label_en: The Network State
+        caption_zh: 《网络国家》· 中英对照阅读和音频播放
+        caption_en: The Network State · Parallel English and Chinese text with audio
+      - image: books-honglou.png
+        label_zh: 红楼梦 · 人物标记
+        label_en: Dream of the Red Chamber
+        caption_zh: 《红楼梦》· 章回目录、原文、白话与人物标记
+        caption_en: Dream of the Red Chamber · Chapter navigation, parallel text and character highlights
+      - image: books-qinghe.png
+        label_zh: 金瓶梅 · 财务往来
+        label_en: Jin Ping Mei · Accounts
+        caption_zh: 《清河日记》·《金瓶梅》第一回的财务往来与原文出处
+        caption_en: Qinghe Diary · Transactions in the first chapter of Jin Ping Mei with references to the text
+      - image: books-weijin.png
+        label_zh: 魏晋史 · 家族关系图
+        label_en: Wei–Jin family ties
+        caption_zh: 《魏晋之际的政治权力与家族网络》· 对照史料和人物关系图
+        caption_en: Political power and family networks during the Wei–Jin transition · Sources and kinship diagram
+      - image: books-mmt.png
+        label_zh: 货币理论 · 论文图解
+        label_en: Monetary theory
+        caption_zh: 《对“现代货币理论”的批判》· 对照论文原文与章节图解
+        caption_en: A critique of Modern Monetary Theory · Paper and illustrated chapter notes
+
+  - id: exam
+    category: education
+    zh: 公考研习室 · 国家公务员考试笔试与面试系统
+    en: China’s National Civil Service Exam · Written Tests & Interviews
+    home_title_zh: "公考研习室 · 国考笔试与面试"
+    home_title_en: "Civil Service Exam Practice"
+    home_zh: "用历年真题练习行测和申论，模拟面试，查询职位。"
+    home_en: "Practice past aptitude and essay exams, rehearse interviews and look up civil service posts."
+    summary_zh: 我把选岗、笔试和面试练习放在一起。选好年份和试卷后，行测可以限时作答、复盘错题。申论可以一边批注材料，一边在方格答题纸上写作。面试可以抽签入场，面对五位模拟考官作答，再回听自己的录音。
+    summary_en: I built a study tool for choosing posts, practicing written exams and rehearsing interviews. I can review mistakes after a timed aptitude test, annotate sources beside a gridded essay sheet, or draw an interview slot, practice before five simulated panelists and replay my answers.
+    datasets:
+      - label_zh: 历年笔试
+        label_en: Written papers
+        zh: 国考笔试历史数据覆盖 2000 至 2027 年全部 28 个招录年度，包括行测 51 套、申论 53 套，共 104 套。另收录全国 31 个省区市的地方考试资料。
+        en: The national archive covers all 28 recruitment years from 2000 through 2027. Its 104 papers include 51 aptitude tests and 53 essay exams. Separate materials cover local exams in 31 provincial-level regions.
+      - label_zh: 面试题库
+        label_en: Interview practice
+        zh: 共 659 组、2,369 道面试题，包含历年真题和模拟练习，可按地区和题组选择。
+        en: The interview bank contains 2,369 questions in 659 sets, combining past questions and practice prompts. I can browse by region and set.
+      - label_zh: 招录职位
+        label_en: Recruitment
+        zh: 2027 年国考招录计划列出 19,426 个职位，计划招录 35,691 人。可以按招录部门查看职位要求、考试类别和招录人数。
+        en: The 2027 national recruitment plan lists 19,426 posts and 35,691 planned hires. The directory shows eligibility requirements, exam type and hiring targets by agency.
+    screenshot_gallery: true
+    views:
+      - image: exam-map.png
+        label_zh: 历年试卷地图
+        label_en: Exam archive
+        caption_zh: 公考研习室 · 按地区和招录年度选取试卷
+        caption_en: Civil service exam archive · Select a paper by region and recruitment year
+      - image: exam-aptitude.png
+        label_zh: 行测计时答题
+        label_en: Timed aptitude test
+        caption_zh: 国考行测 · 限时作答与题号导航
+        caption_en: National aptitude test · Timed questions and navigation
+      - image: exam-essay.png
+        label_zh: 申论材料与答题纸
+        label_en: Essay workspace
+        caption_zh: 国考申论 · 左侧阅读和批注材料，右侧在方格纸上作答
+        caption_en: Essay exam · Annotate the source material and write on a gridded answer sheet
+      - image: exam-interview.png
+        label_zh: 结构化模拟面试
+        label_en: Mock interview
+        caption_zh: 面试题库 · 抽签入场与五人模拟考官席
+        caption_en: Structured interviews · Draw a slot and practice before a simulated five-member panel
+      - image: exam-guide.png
+        label_zh: 报考指南
+        label_en: Application guide
+        caption_zh: 报考指南 · 按招录单位核对考试类别和职位要求
+        caption_en: Application guide · Exam categories and job requirements by recruiting agency
+      - image: exam-positions.png
+        label_zh: 招录机构与职位
+        label_en: Agencies and posts
+        caption_zh: 国考招录机构图谱 · 按部门查询职位与计划招录人数
+        caption_en: National recruitment directory · Look up posts and planned hires by agency
+
+  - id: grants
+    category: education
+    zh: 国家自然科学基金与国家社科基金项目库
+    en: Natural and Social Science Grants in China
+    featured: true
+    stat_zh: 171,568 条记录 · 三类资助来源
+    stat_en: 171,568 records · Three funding sources
+    views:
+      - image: nsfc-grants.jpg
+        label_zh: 国家自然科学基金
+        label_en: Natural sciences
+        caption_zh: 国家自然科学基金 · 经管相关项目的年度分布与核对进度
+        caption_en: National Natural Science Foundation of China · Annual coverage of economics and management grants
+      - image: nssfc-moe-grants.jpg
+        label_zh: 国家社科基金与教育部
+        label_en: Social sciences & education
+        caption_zh: 国家社科基金与教育部人文社科项目 · 按类别和年度核对立项数量
+        caption_en: National Social Science Fund and Ministry of Education · Awards by category and year
+    home_title_en: "Research Grants in China"
+    home_zh: "比较各年度的资助方向，查阅项目和承担单位。"
+    home_en: "Compare funding priorities by year and discipline and identify the institutions carrying out the research."
+    summary_zh: "哪些研究议题连续多年获得资助？为区分选题的变化和资料的缺失，我逐年对照入库数和官方立项数。部分年份、类别仍有缺口，缺少官方总数时不计算覆盖率。"
+    summary_en: "Which topics attract funding year after year? To separate shifts in funding from gaps in the collection, I compare annual counts with official awards by category. Coverage remains incomplete. I leave the rate blank when no official total is available."
+    data_zh: 三类资助共 171,568 条。国家自然科学基金收录管理科学部及交叉学科中与经管相关的 28,337 条记录。国家社科基金有 123,998 条，年份跨度为 1991 至 2026 年。教育部人文社科项目有 19,233 条，覆盖 2019 至 2024 年。
+    data_en: The database contains 171,568 awards. The National Natural Science Foundation of China accounts for 28,337 records in management science and related interdisciplinary research. The National Social Science Fund contributes 123,998 records spanning 1991–2026, and the Ministry of Education contributes 19,233 humanities and social science awards from 2019–2024.
+
+  - id: law
+    category: public
+    image: law.png
+    zh: 法律对比工作台
+    en: Chinese Legislation & Internal Party Regulations
+    caption_zh: 宪法不同版本的条文并排对照
+    caption_en: Side-by-side comparison of constitutional amendments
+    home_title_zh: "法律法规与党内法规对比"
+    home_title_en: "Laws and Party Rules"
+    home_zh: "逐条比较国家法律法规和党内法规各自的历次修订。"
+    home_en: "Track amendments to Chinese legislation and internal regulations of the Communist Party of China."
+    summary_zh: "把 1982 年宪法和 2018 年修正文本并排放置，哪些条文变了？我借鉴 Git 的版本管理方式，逐条标出文字、标点和条号的变化。研究国家立法时，可以回查修改决定、会议记录和表决资料。党内法规按自身的修订沿革单独对照。"
+    summary_en: "What changed between China’s 1982 Constitution and its 2018 revision? I use Git-style comparisons to highlight changes in wording, punctuation and article numbers. I trace legislation back to amendments, meetings and votes, and track internal Party rules in their own revision histories."
+    datasets:
+      - label_zh: 国家法律法规与主库统计
+        label_en: Legislation and main catalog
+        zh: "主库涵盖宪法、法律、行政法规、部门规章、司法解释及相关文件。全库 3,121 份文本均可阅读，其中 2,348 个可对比版本拆分为 113,964 个条文单元，形成 626 组相邻版本对比。"
+        en: "The main collection covers the Constitution, laws, administrative regulations, departmental rules, judicial interpretations and related texts. Across all categories it holds 3,121 readable documents. The 2,348 comparable versions contain 113,964 article units and form 626 pairs of successive versions."
+      - label_zh: 全国扩展库
+        label_en: National and local coverage
+        zh: 扩展库收录地方性法规、地方政府规章等 9 类文件，共 33,817 组、43,316 个版本。与主库重合的部分按各库口径分别统计。
+        en: The extended collection groups 43,316 versions into 33,817 sets across nine categories, including local regulations and local government rules. I report it separately because it overlaps with the main catalog.
+      - label_zh: 中国共产党党内法规
+        label_en: Internal Party regulations
+        zh: "主库中有 247 份党内法规及相关文件，按 195 个题名归集。可逐段对照 1982 至 2022 年的 9 个党章版本，也可查阅《中国共产党纪律处分条例》的历次修订。1987 年党章对照稿根据修正案推演。"
+        en: "The main collection includes 247 internal Party regulations and related documents under 195 titles. It covers nine versions of the Party Constitution from 1982 to 2022 and revisions to the disciplinary rules. I reconstructed the 1987 text from the amendment."
+
+  - id: economists
+    category: finance
+    image: atlas.jpg
+    zh: 经济金融学家与学派图谱
+    en: Economists & Schools of Thought
+    caption_zh: 《新经管导论》经济学家图谱总索引
+    caption_en: Index of economists in the introductory curriculum
+    home_zh: "沿师承关系与学术论战，追溯经济思想的传播。"
+    home_en: "Trace how economic ideas spread through mentors, universities and scholarly debates."
+    summary_zh: 我把《新经管导论》中的人物、著作和论战连成图谱。读者可以从大萧条或滞胀之争出发，沿人物生平、师承关系和任教地点，追踪不同解释如何形成和传播。
+    summary_en: I built an atlas for my introductory economics course. A reader can start with debates about the Great Depression or stagflation, then follow economists’ careers, mentors and teaching posts to see how competing explanations spread.
+    data_zh: 中国卷收录 108 人、17 个学派与传统、9 场论战。西方卷收录 222 人、26 个学派条目、43 场论战。另设五道口早期师资专题，梳理研究员、顾问与海外讲学者对金融改革的影响。
+    data_en: The China volume covers 108 people, 17 schools and traditions, and nine debates. The Western volume covers 222 people, 26 schools and 43 debates. A separate feature explores how early Wudaokou researchers, advisers and visiting lecturers contributed to financial reform.
+
+  - id: visits
+    category: public
+    zh: 中国国家领导人足迹分析
+    en: Official Visits by Chinese State Leaders
+    home_title_en: Visits by Chinese Leaders
+    home_zh: 在地图上查阅五位中国领导人的国内考察与出访记录，逐站核对史料。
+    home_en: Trace domestic and overseas visits by five Chinese leaders and check the sources for each stop.
+    summary_zh: 1992 年 1 月，邓小平在深圳的五天里去了哪些地方？我对照记者和随行人员的回忆，把 20 日登上国贸大厦、22 日在仙湖植物园植树等活动逐日标在地图上。点开一站，就能回查出处。
+    summary_en: Where did Deng Xiaoping go during his five days in Shenzhen in January 1992? I mapped his stops using accounts by reporters and people who traveled with him. He visited the Guomao Building on January 20 and planted a tree at the Fairy Lake Botanical Garden on January 22. Each stop links to its sources.
+    data_zh: 我从年谱、报刊和地方志中整理出 4,944 条资料，追溯毛泽东、邓小平、江泽民、胡锦涛和习近平自 1949 年以来的国内考察与出访。同一行程可有多份史料。图集另列 30 条任职驻地记录。
+    data_en: The atlas draws on 4,944 records from chronologies, newspapers and local gazetteers to trace domestic and overseas visits by Mao Zedong, Deng Xiaoping, Jiang Zemin, Hu Jintao and Xi Jinping since 1949. Several sources may describe the same trip. A separate map layer shows where they held office, based on 30 appointment records.
+    screenshot_gallery: true
+    views:
+      - image: visits-china.png
+        label_zh: 全国足迹
+        label_en: China map
+        caption_zh: 五位领导人的国内考察地点。圆圈内的数字表示聚合的地点数，紫色方块标记任职机关驻地。
+        caption_en: Domestic visits by five Chinese leaders. Numbers show how many places are grouped at each point. Purple squares mark office locations.
+      - image: visits-shenzhen.png
+        label_zh: 深圳考察
+        label_en: Shenzhen visit
+        caption_zh: 邓小平在深圳的考察行程。右侧列出 1992 年 1 月 19 日至 23 日间有具体场所记录的四站及其出处。
+        caption_en: Deng Xiaoping’s visit to Shenzhen, January 19–23, 1992. The panel lists four stops identified by name and the sources for each.
+
+  - id: meetings
+    category: public
+    zh: 中国党政会议与决策文献数据库
+    en: Archive of Political Meetings and Policy Documents in China
+    home_title_en: Political Meetings in China
+    home_zh: 按机构、届次和议题查阅会议资料，追踪一项政策从讨论到通过的过程。
+    home_en: Search by institution, session or topic to see where a policy was debated and when it was adopted.
+    summary_zh: 1959 年的「庐山会议」包括哪两次会议？我把 7 月 2 日开幕的中央政治局扩大会议和 8 月 2 日开幕的八届八中全会分开编目。对读会议记录和全会公报，可以看到讨论如何从纠正「大跃进」中的偏差转向批判彭德怀。
+    summary_en: Which two meetings made up the 1959 Lushan Conference? I created separate entries for the enlarged Politburo meeting that opened on July 2 and the Central Committee plenum that began on August 2. Reading the meeting records alongside the plenum communiqué shows how the discussion shifted from correcting problems in the Great Leap Forward to criticizing Peng Dehuai.
+    data_zh: 我将 1921 至 2026 年的会议资料按机构编成 84 册，总索引区分 20 种会议形态。检索「公立医院」，可以对读 2015 年城市公立医院改革试点文件和 2021 年公立医院高质量发展文件。
+    data_en: I organized meeting records from 1921 to 2026 into 84 volumes by institution. The index distinguishes 20 types of meetings. A search for public hospitals brings together the 2015 proposals for urban hospital reform pilots and the 2021 guidelines on improving public hospitals.
+    screenshot_gallery: true
+    views:
+      - image: meetings-lushan.png
+        label_zh: 庐山的两次会议
+        label_en: Two meetings at Lushan
+        caption_zh: 1959 年庐山会议的两段会期。中央政治局扩大会议与八届八中全会分别召开 31 天和 15 天。
+        caption_en: Two meetings at Lushan in 1959. The enlarged Politburo meeting lasted 31 days, followed by a 15-day plenum of the Eighth Central Committee.
+
+  - id: footprints
+    category: personal
+    zh: 赛博足迹
+    en: Cyber Footprints
+    home_zh: "按地点和年代回顾我看过的电影、剧集和玩过的游戏。"
+    home_en: "Explore films, series and games I have enjoyed through maps and timelines."
+    summary_zh: 我把看过的电影、剧集和玩过的游戏放在同一张地图上。选中一座城市，可以比较不同作品如何描绘它。沿游戏战役的时间线，还可以逐关回看故事发生的地点。
+    summary_en: I map films, series and games from my own collection. Selecting a city reveals how different works portray it. A campaign timeline follows the story from one mission location to the next.
+    link: /footprints/
+    link_zh: 进入赛博足迹展厅
+    link_en: Explore Cyber Footprints
